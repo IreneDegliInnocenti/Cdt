@@ -1,0 +1,294 @@
+:root {
+    --bg-page: #f3efe8;
+    --bg-panel: #fdfbf6;
+    --bg-soft: #eee6da;
+    --text-main: #2f2a25;
+    --text-muted: #665d52;
+    --accent: #7a5538;
+    --accent-dark: #5f3f28;
+    --border: #d7cbbe;
+    --shadow: 0 10px 30px rgba(53, 38, 20, 0.11);
+    --hl-person: #ead8cd;
+    --hl-place: #dde8d8;
+    --hl-role: #dddff0;
+    --hl-org: #ece1d3;
+    --hl-date: #d8e7eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--text-main);
+    font-family: "Lora", "Georgia", serif;
+    line-height: 1.65;
+    background:
+        radial-gradient(circle at 15% 10%, rgba(138, 90, 52, 0.14), transparent 36%),
+        radial-gradient(circle at 85% 85%, rgba(108, 68, 38, 0.08), transparent 42%),
+        var(--bg-page);
+}
+
+header {
+    max-width: 1200px;
+    margin: 28px auto 16px;
+    padding: 24px clamp(18px, 3vw, 34px);
+    background: linear-gradient(120deg, #f8f2e8, #f1e4cf);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+header h1 {
+    margin: 0;
+    font-family: "Cormorant Garamond", "Times New Roman", serif;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    font-size: clamp(1.45rem, 2.6vw, 2.2rem);
+    color: #3a2310;
+}
+
+header p {
+    margin: 10px 0 0;
+    color: var(--text-muted);
+    font-size: 0.98rem;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px clamp(16px, 3vw, 28px) 28px;
+}
+
+.metadata {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.section {
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: 0 6px 20px rgba(60, 45, 28, 0.08);
+}
+
+.section h2 {
+    margin: 0 0 10px;
+    font-family: "Cormorant Garamond", "Times New Roman", serif;
+    font-size: 1.55rem;
+    font-weight: 600;
+    color: var(--accent-dark);
+    border-bottom: 1px solid #e5d8c8;
+    padding-bottom: 4px;
+}
+
+.section p {
+    margin: 8px 0;
+}
+
+.subsection p {
+    margin: 6px 0;
+}
+
+.label {
+    color: var(--accent-dark);
+    font-weight: 600;
+    margin-right: 4px;
+}
+
+#phenomenon-buttons {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 4px;
+    padding: 12px;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.phenomenon-btn {
+    border: 1px solid #b9a48d;
+    background: #fff8eb;
+    color: #3c2c1f;
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+.phenomenon-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(76, 51, 30, 0.16);
+    background: #f8ecd9;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: minmax(280px, 44%) minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+}
+
+.column {
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(60, 45, 28, 0.1);
+}
+
+.column h2 {
+    margin: 0 0 12px;
+    font-family: "Cormorant Garamond", "Times New Roman", serif;
+    font-size: 1.65rem;
+    font-weight: 600;
+    color: var(--accent-dark);
+}
+
+.facsimile-column {
+    max-height: 80vh;
+    overflow: auto;
+}
+
+.facsimile-column img {
+    width: 100%;
+    display: block;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #cdbca5;
+    box-shadow: 0 4px 12px rgba(40, 28, 16, 0.13);
+}
+
+.transcription-column {
+    font-size: 1.05rem;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(251, 246, 236, 0.8)),
+        repeating-linear-gradient(to bottom,
+            rgba(120, 92, 67, 0.05) 0,
+            rgba(120, 92, 67, 0.05) 1px,
+            transparent 1px,
+            transparent 30px);
+}
+
+.transcription-text {
+    -webkit-column-count: 2;
+    column-count: 2;
+    column-gap: 2.2rem;
+    -webkit-column-gap: 2.2rem;
+    column-rule: 1px solid rgba(122, 85, 56, 0.18);
+    -webkit-column-fill: balance;
+    column-fill: balance;
+}
+
+.transcription-text .column-break {
+    display: block;
+    break-before: column;
+    -webkit-column-break-before: always;
+    page-break-before: always;
+    height: 0;
+}
+
+.transcription-text>.column-break:first-child {
+    display: none;
+}
+.transcription-text .text-block {
+    display: block;
+    margin: 0 0 1.2rem;
+    padding: 0.75rem 0.85rem;
+    background: rgba(255, 251, 241, 0.86);
+    border: 1px solid rgba(122, 85, 56, 0.24);
+    border-radius: 10px;
+}
+.transcription-text .text-block:last-child {
+    margin-bottom: 0;
+}
+
+.transcription-column br {
+    line-height: 1.8;
+}
+
+.transcription-column a {
+    color: inherit;
+    text-decoration: none;
+}
+
+footer {
+    max-width: 1200px;
+    margin: 8px auto 24px;
+    padding: 14px 18px;
+    text-align: center;
+    color: var(--text-muted);
+    background: linear-gradient(120deg, #f8f2e8, #f1e4cf);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(60, 45, 28, 0.1);
+}
+
+footer p {
+    margin: 0;
+}
+
+.persone,
+.luoghi,
+.organizzazione,
+.ruoli,
+.date {
+    border-bottom: 1px dotted rgba(92, 65, 40, 0.45);
+    border-radius: 4px;
+    padding: 0 2px;
+    transition: background-color 0.2s ease;
+}
+
+@media (max-width: 980px) {
+    .metadata {
+        grid-template-columns: 1fr;
+    }
+
+    .columns {
+        grid-template-columns: 1fr;
+    }
+
+    .facsimile-column {
+        max-height: none;
+    }
+
+}
+
+@media (max-width: 640px) {
+    header {
+        margin-top: 16px;
+        border-radius: 10px;
+    }
+
+    .section,
+    .column {
+        border-radius: 10px;
+        padding: 14px;
+    }
+
+    #phenomenon-buttons,
+    footer {
+        border-radius: 10px;
+    }
+
+    .transcription-column {
+        font-size: 1rem;
+    }
+
+    .transcription-text {
+        -webkit-column-count: 1;
+        column-count: 1;
+    }
+}

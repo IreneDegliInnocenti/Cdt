@@ -1,0 +1,1914 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?xml-stylesheet type= "text/xsl" href="Cdt.xsl"?>
+
+<!DOCTYPE TEI SYSTEM "tei_all.dtd">
+
+<TEI xml:lang = "it"
+      xmlns="http://www.tei-c.org/ns/1.0">
+      <teiHeader>
+            <fileDesc>
+                  <titleStmt>
+                        <title>
+        La Rassegna Settimanale, Volume 5, Fascicolo 126
+                        </title>
+                        <respStmt>
+                              <resp>Codifica TEI realizzata da: </resp>
+                              <name xml:id="IDI">Irene Degli Innocenti</name>
+                        </respStmt>
+                        <sponsor>Università di Pisa</sponsor>
+                  </titleStmt>
+                  <publicationStmt>
+                        <publisher>Università di Pisa</publisher>
+                        <pubPlace>Pisa</pubPlace>
+                        <date>2026</date>
+                        <availability status="free">
+                              <p>L'edizione digitale è consultabile liberamente</p>
+                        </availability>
+                  </publicationStmt>
+
+                  <seriesStmt>
+
+                        <title>Edizione elettronica della rivista "La Rassegna Settimanale"</title>
+                        <respStmt>
+                              <resp>coordinata dal professor</resp>
+                              <name>Angelo Mario Del Grosso</name>
+                        </respStmt>
+                  </seriesStmt>
+
+                  <notesStmt>
+                        <note>La digitalizzazione e l'indicizzazione della Rassegna settimanale è stata realizzata nell'ambito delle iniziative previste per il Centenario della morte di Leopoldo Franchetti.</note>
+                        <note>La scansione digitale dell'intera rivista è consultabile sul sito: <ref target="https://rassegnasettimanale.animi.it">rassegnasettimanale.animi.it</ref>
+                        </note>
+                  </notesStmt>
+
+                  <sourceDesc>
+                        <biblStruct type="article">
+                              <analytic xml:id="art1">
+                                    <title level="a">L'elezione dell'ufficio di presidenza della camera</title>
+                                    <textLang mainLang="it">Italiano</textLang>
+                              </analytic>
+                              <analytic xml:id="art2">
+                                    <title level="a">Il parlamentarismo e l'amministrazione</title>
+                                    <textLang mainLang="it">Italiano</textLang>
+                              </analytic>
+                              <analytic xml:id="bibliografia1">
+                                    <author>
+                                          <persName>Crivellucci Amedeo</persName>
+                                    </author>
+                                    <title level="m">La controversia della lingua nel cinquecento</title>
+                                    <date>1880</date>
+                                    <textLang mainLang="it">Italiano</textLang>
+                              </analytic>
+                              <analytic xml:id="bibliografia2">
+                                    <author>
+                                          <persName>Michelangelo Schipa</persName>
+                                    </author>
+                                    <title level="m">Alfano I, arcivescovo di Salerno</title>
+                                    <date>1880</date>
+                                    <textLang mainLang="it">Italiano</textLang>
+                              </analytic>
+                              <analytic xml:id="notizia1">
+                                    <title level="m">Periodici Inglesi</title>
+                                    <date>1880</date>
+                                    <textLang mainLang="it">Italiano</textLang>
+                              </analytic>
+                              <analytic xml:id="notizia2">
+                                    <title level="m">Periodici Francesi</title>
+                                    <date>1880</date>
+                                    <textLang mainLang="it">Italiano</textLang>
+                              </analytic>
+
+                              <analytic xml:id="notizia3">
+                                    <title level="m">Periodici tedeschi</title>
+                                    <date>1880</date>
+                                    <textLang mainLang="it">Italiano</textLang>
+                              </analytic>
+
+
+                              <monogr>
+                                    <title level="j"> La Rassegna di Politica, Scienze, Lettere ed Arti</title>
+                                    <textLang mainLang="it">Italiano</textLang>
+                                    <respStmt>
+                                          <resp>Fondata da</resp>
+                                          <name>Leopoldo Franchetti</name>
+                                          <name>Sydney Sonnino</name>
+                                    </respStmt>
+                                    <imprint>
+                                          <pubPlace>Roma</pubPlace>
+                                          <publisher>Tipografia Barbera</publisher>
+                                          <date when="30-11-1879">30 maggio 1880</date>
+                                    </imprint>
+                                    <biblScope unit="volume">5</biblScope>
+                                    <biblScope unit="article">126</biblScope>
+                                    <biblScope unit="page">365, 366, 367, 368, 379, 382 </biblScope>
+                              </monogr>
+                        </biblStruct>
+                  </sourceDesc>
+            </fileDesc>
+
+            <encodingDesc>
+                  <projectDesc>
+                        <p>Il testo rispetta le linee guida della TEI ed è stato realizzato per il corso di Codifica Di Testi dell'<orgName>Università di Pisa</orgName>
+                        </p>
+                  </projectDesc>
+            </encodingDesc>
+      </teiHeader>
+
+      <facsimile>
+
+            <!--PAGINA 365-->
+            <surface xml:id="pag365" n="365">
+                  <graphic url='Vol5-1880-2-S1-F126_page-0003.jpg' width='1168.666666px' height='1701.666666px' />
+                  <zone xml:id="riga1art1" ulx="99" uly="259" lrx="590" lry="281" />
+                  <zone xml:id="riga2art1" ulx="279" uly="295" lrx="426" lry="309" />
+                  <zone xml:id="riga3art1" ulx="121" uly="312" lrx="600" lry="332" />
+                  <zone xml:id="riga4art1" ulx="96" uly="344" lrx="605" lry="352" />
+                  <zone xml:id="riga5art1" ulx="95" uly="365" lrx="607" lry="377" />
+                  <zone xml:id="riga6art1" ulx="94" uly="387" lrx="603" lry="396" />
+                  <zone xml:id="riga7art1" ulx="92" uly="406" lrx="605" lry="419" />
+                  <zone xml:id="riga8art1" ulx="93" uly="427" lrx="606" lry="440" />
+                  <zone xml:id="riga9art1" ulx="94" uly="452" lrx="607" lry="460" />
+                  <zone xml:id="riga10art1" ulx="92" uly="470" lrx="611" lry="482" />
+                  <zone xml:id="riga11art1" ulx="92" uly="491" lrx="605" lry="503" />
+                  <zone xml:id="riga12art1" ulx="97" uly="515" lrx="605" lry="522" />
+                  <zone xml:id="riga13art1" ulx="99" uly="535" lrx="605" lry="544" />
+                  <zone xml:id="riga14art1" ulx="97" uly="558" lrx="603" lry="567" />
+                  <zone xml:id="riga15art1" ulx="101" uly="574" lrx="605" lry="584" />
+                  <zone xml:id="riga16art1" ulx="97" uly="596" lrx="605" lry="607" />
+                  <zone xml:id="riga17art1" ulx="96" uly="620" lrx="602" lry="630" />
+                  <zone xml:id="riga18art1" ulx="96" uly="640" lrx="604" lry="652" />
+                  <zone xml:id="riga19art1" ulx="95" uly="660" lrx="603" lry="669" />
+                  <zone xml:id="riga20art1" ulx="95" uly="686" lrx="609" lry="694" />
+                  <zone xml:id="riga21art1" ulx="97" uly="706" lrx="609" lry="716" />
+                  <zone xml:id="riga22art1" ulx="127" uly="725" lrx="601" lry="738" />
+                  <zone xml:id="riga23art1" ulx="93" uly="741" lrx="604" lry="758" />
+                  <zone xml:id="riga24art1" ulx="92" uly="771" lrx="605" lry="783" />
+                  <zone xml:id="riga25art1" ulx="100" uly="790" lrx="607" lry="800" />
+                  <zone xml:id="riga26art1" ulx="98" uly="813" lrx="605" lry="823" />
+                  <zone xml:id="riga27art1" ulx="101" uly="833" lrx="613" lry="844" />
+                  <zone xml:id="riga28art1" ulx="86" uly="855" lrx="604" lry="865" />
+                  <zone xml:id="riga29art1" ulx="97" uly="875" lrx="607" lry="889" />
+                  <zone xml:id="riga30art1" ulx="97" uly="895" lrx="605" lry="905" />
+                  <zone xml:id="riga31art1" ulx="99" uly="920" lrx="606" lry="930" />
+                  <zone xml:id="riga32art1" ulx="95" uly="940" lrx="605" lry="952" />
+                  <zone xml:id="riga33art1" ulx="101" uly="960" lrx="603" lry="976" />
+                  <zone xml:id="riga34art1" ulx="99" uly="984" lrx="607" lry="996" />
+                  <zone xml:id="riga35art1" ulx="99" uly="1006" lrx="605" lry="1016" />
+                  <zone xml:id="riga36art1" ulx="101" uly="1025" lrx="607" lry="1039" />
+                  <zone xml:id="riga37art1" ulx="101" uly="1050" lrx="609" lry="1062" />
+                  <zone xml:id="riga38art1" ulx="95" uly="1069" lrx="611" lry="1084" />
+                  <zone xml:id="riga39art1" ulx="94" uly="1090" lrx="611" lry="1107" />
+                  <zone xml:id="riga40art1" ulx="95" uly="1114" lrx="571" lry="1125" />
+                  <zone xml:id="riga41art1" ulx="125" uly="1134" lrx="604" lry="1150" />
+                  <zone xml:id="riga42art1" ulx="99" uly="1155" lrx="613" lry="1165" />
+                  <zone xml:id="riga43art1" ulx="95" uly="1174" lrx="613" lry="1190" />
+                  <zone xml:id="riga44art1" ulx="100" uly="1199" lrx="607" lry="1209" />
+                  <zone xml:id="riga45art1" ulx="98" uly="1218" lrx="609" lry="1232" />
+                  <zone xml:id="riga46art1" ulx="96" uly="1242" lrx="610" lry="1252" />
+                  <zone xml:id="riga47art1" ulx="98" uly="1264" lrx="610" lry="1275" />
+                  <zone xml:id="riga48art1" ulx="97" uly="1284" lrx="615" lry="1296" />
+                  <zone xml:id="riga49art1" ulx="99" uly="1308" lrx="613" lry="1313" />
+                  <zone xml:id="riga50art1" ulx="95" uly="1326" lrx="612" lry="1337" />
+                  <zone xml:id="riga51art1" ulx="99" uly="1350" lrx="609" lry="1366" />
+                  <zone xml:id="riga52art1" ulx="91" uly="1376" lrx="610" lry="1382" />
+                  <zone xml:id="riga53art1" ulx="95" uly="1393" lrx="611" lry="1404" />
+                  <zone xml:id="riga54art1" ulx="99" uly="1414" lrx="609" lry="1423" />
+                  <zone xml:id="riga55art1" ulx="99" uly="1434" lrx="606" lry="1444" />
+                  <zone xml:id="riga56art1" ulx="101" uly="1458" lrx="606" lry="1466" />
+                  <zone xml:id="riga57art1" ulx="101" uly="1479" lrx="608" lry="1488" />
+                  <zone xml:id="riga58art1" ulx="100" uly="1498" lrx="608" lry="1507" />
+                  <zone xml:id="riga59art1" ulx="99" uly="1519" lrx="573" lry="1544" />
+                  <zone xml:id="riga60art1" ulx="641" uly="264" lrx="1126" lry="279" />
+                  <zone xml:id="riga61art1" ulx="621" uly="290" lrx="1119" lry="300" />
+                  <zone xml:id="riga62art1" ulx="613" uly="307" lrx="1118" lry="320" />
+                  <zone xml:id="riga63art1" ulx="618" uly="332" lrx="1125" lry="342" />
+                  <zone xml:id="riga64art1" ulx="614" uly="351" lrx="1129" lry="363" />
+                  <zone xml:id="riga65art1" ulx="619" uly="370" lrx="1123" lry="384" />
+                  <zone xml:id="riga66art1" ulx="615" uly="394" lrx="1126" lry="402" />
+                  <zone xml:id="riga67art1" ulx="618" uly="417" lrx="1123" lry="430" />
+                  <zone xml:id="riga68art1" ulx="619" uly="435" lrx="1125" lry="447" />
+                  <zone xml:id="riga69art1" ulx="617" uly="455" lrx="1123" lry="470" />
+                  <zone xml:id="riga70art1" ulx="617" uly="478" lrx="1125" lry="490" />
+                  <zone xml:id="riga71art1" ulx="617" uly="496" lrx="1123" lry="514" />
+                  <zone xml:id="riga72art1" ulx="617" uly="520" lrx="1124" lry="533" />
+                  <zone xml:id="riga73art1" ulx="621" uly="547" lrx="1123" lry="556" />
+                  <zone xml:id="riga74art1" ulx="621" uly="562" lrx="1126" lry="575" />
+                  <zone xml:id="riga75art1" ulx="619" uly="580" lrx="1126" lry="597" />
+                  <zone xml:id="riga76art1" ulx="617" uly="607" lrx="1130" lry="618" />
+                  <zone xml:id="riga77art1" ulx="617" uly="627" lrx="1126" lry="638" />
+                  <zone xml:id="riga78art1" ulx="619" uly="648" lrx="1122" lry="666" />
+                  <zone xml:id="riga79art1" ulx="615" uly="670" lrx="924" lry="680" />
+                  <zone xml:id="riga80art1" ulx="638" uly="687" lrx="1131" lry="698" />
+                  <zone xml:id="riga81art1" ulx="622" uly="708" lrx="1124" lry="725" />
+                  <zone xml:id="riga82art1" ulx="620" uly="734" lrx="1132" lry="741" />
+                  <zone xml:id="riga83art1" ulx="617" uly="752" lrx="1130" lry="766" />
+                  <zone xml:id="riga84art1" ulx="620" uly="776" lrx="1128" lry="790" />
+                  <zone xml:id="riga85art1" ulx="619" uly="798" lrx="1127" lry="810" />
+                  <zone xml:id="riga86art1" ulx="621" uly="819" lrx="1128" lry="836" />
+                  <zone xml:id="riga87art1" ulx="623" uly="841" lrx="1128" lry="851" />
+                  <zone xml:id="riga88art1" ulx="621" uly="858" lrx="1130" lry="870" />
+                  <zone xml:id="riga89art1" ulx="620" uly="883" lrx="1127" lry="894" />
+                  <zone xml:id="riga90art1" ulx="618" uly="905" lrx="1126" lry="918" />
+                  <zone xml:id="riga91art1" ulx="619" uly="924" lrx="1127" lry="942" />
+                  <zone xml:id="riga92art1" ulx="615" uly="946" lrx="1127" lry="960" />
+                  <zone xml:id="riga93art1" ulx="618" uly="969" lrx="1125" lry="982" />
+                  <zone xml:id="riga94art1" ulx="621" uly="989" lrx="1131" lry="1006" />
+                  <zone xml:id="riga95art1" ulx="619" uly="1014" lrx="1129" lry="1024" />
+                  <zone xml:id="riga96art1" ulx="616" uly="1033" lrx="1129" lry="1046" />
+                  <zone xml:id="riga97art1" ulx="621" uly="1058" lrx="1059" lry="1063" />
+                  <zone xml:id="riga98art1" ulx="644" uly="1078" lrx="1124" lry="1088" />
+                  <zone xml:id="riga99art1" ulx="619" uly="1096" lrx="1131" lry="1110" />
+                  <zone xml:id="riga100art1" ulx="623" uly="1119" lrx="1131" lry="1130" />
+                  <zone xml:id="riga101art1" ulx="620" uly="1136" lrx="1129" lry="1149" />
+                  <zone xml:id="riga102art1" ulx="621" uly="1154" lrx="1133" lry="1169" />
+                  <zone xml:id="riga103art1" ulx="623" uly="1182" lrx="1125" lry="1193" />
+                  <zone xml:id="riga104art1" ulx="622" uly="1200" lrx="1135" lry="1213" />
+                  <zone xml:id="riga105art1" ulx="623" uly="1225" lrx="1126" lry="1236" />
+                  <zone xml:id="riga106art1" ulx="621" uly="1246" lrx="1131" lry="1258" />
+                  <zone xml:id="riga107art1" ulx="623" uly="1267" lrx="1130" lry="1280" />
+                  <zone xml:id="riga108art1" ulx="623" uly="1288" lrx="1129" lry="1302" />
+                  <zone xml:id="riga109art1" ulx="623" uly="1308" lrx="1133" lry="1319" />
+                  <zone xml:id="riga110art1" ulx="627" uly="1329" lrx="1135" lry="1345" />
+                  <zone xml:id="riga111art1" ulx="623" uly="1352" lrx="1127" lry="1365" />
+                  <zone xml:id="riga112art1" ulx="624" uly="1371" lrx="1132" lry="1386" />
+                  <zone xml:id="riga113art1" ulx="623" uly="1394" lrx="1131" lry="1405" />
+                  <zone xml:id="riga114art1" ulx="622" uly="1411" lrx="1129" lry="1428" />
+                  <zone xml:id="riga115art1" ulx="621" uly="1435" lrx="1128" lry="1450" />
+                  <zone xml:id="riga116art1" ulx="627" uly="1456" lrx="1131" lry="1470" />
+                  <zone xml:id="riga117art1" ulx="623" uly="1479" lrx="1129" lry="1489" />
+                  <zone xml:id="riga118art1" ulx="616" uly="1496" lrx="1129" lry="1510" />
+                  <zone xml:id="riga119art1" ulx="624" uly="1521" lrx="1135" lry="1534" />
+            </surface>
+
+            <!--PAGINA 366-->
+
+            <surface xml:id="pag366" n="366">
+                  <graphic url='Vol5-1880-2-S1-F126_page-0004.jpg' width='1133.666666px' height='1645.666666px' />
+                  <zone xml:id="riga120art1" ulx="76" uly="90" lrx="586" lry="101" />
+                  <zone xml:id="riga121art1" ulx="77" uly="111" lrx="273" lry="125" />
+                  <zone xml:id="riga122art1" ulx="99" uly="132" lrx="587" lry="146" />
+                  <zone xml:id="riga123art1" ulx="74" uly="158" lrx="586" lry="168" />
+                  <zone xml:id="riga124art1" ulx="73" uly="175" lrx="579" lry="189" />
+                  <zone xml:id="riga125art1" ulx="77" uly="196" lrx="585" lry="210" />
+                  <zone xml:id="riga126art1" ulx="79" uly="219" lrx="579" lry="233" />
+                  <zone xml:id="riga127art1" ulx="72" uly="239" lrx="584" lry="251" />
+                  <zone xml:id="riga128art1" ulx="77" uly="264" lrx="589" lry="277" />
+                  <zone xml:id="riga129art1" ulx="79" uly="287" lrx="582" lry="298" />
+                  <zone xml:id="riga130art1" ulx="77" uly="304" lrx="582" lry="317" />
+                  <zone xml:id="riga131art1" ulx="77" uly="325" lrx="580" lry="342" />
+                  <zone xml:id="riga132art1" ulx="75" uly="350" lrx="584" lry="359" />
+                  <zone xml:id="riga133art1" ulx="79" uly="366" lrx="581" lry="380" />
+                  <zone xml:id="riga134art1" ulx="73" uly="390" lrx="587" lry="406" />
+                  <zone xml:id="riga135art1" ulx="77" uly="412" lrx="583" lry="422" />
+                  <zone xml:id="riga136art1" ulx="75" uly="431" lrx="588" lry="443" />
+                  <zone xml:id="riga137art1" ulx="73" uly="453" lrx="587" lry="463" />
+                  <zone xml:id="riga138art1" ulx="73" uly="472" lrx="584" lry="486" />
+                  <zone xml:id="riga139art1" ulx="72" uly="498" lrx="581" lry="508" />
+                  <zone xml:id="riga140art1" ulx="77" uly="518" lrx="585" lry="530" />
+                  <zone xml:id="riga141art1" ulx="79" uly="536" lrx="588" lry="550" />
+                  <zone xml:id="riga142art1" ulx="76" uly="557" lrx="235" lry="572" />
+                  <zone xml:id="riga1art2" ulx="69" uly="595" lrx="590" lry="615" />
+                  <zone xml:id="riga2art2" ulx="103" uly="622" lrx="583" lry="635" />
+                  <zone xml:id="riga3art2" ulx="79" uly="644" lrx="585" lry="660" />
+                  <zone xml:id="riga4art2" ulx="73" uly="668" lrx="590" lry="680" />
+                  <zone xml:id="riga5art2" ulx="75" uly="686" lrx="582" lry="700" />
+                  <zone xml:id="riga6art2" ulx="75" uly="708" lrx="585" lry="721" />
+                  <zone xml:id="riga7art2" ulx="79" uly="732" lrx="584" lry="744" />
+                  <zone xml:id="riga8art2" ulx="79" uly="754" lrx="585" lry="768" />
+                  <zone xml:id="riga9art2" ulx="80" uly="775" lrx="588" lry="787" />
+                  <zone xml:id="riga10art2" ulx="78" uly="794" lrx="593" lry="809" />
+                  <zone xml:id="riga11art2" ulx="77" uly="820" lrx="581" lry="830" />
+                  <zone xml:id="riga12art2" ulx="75" uly="838" lrx="588" lry="854" />
+                  <zone xml:id="riga13art2" ulx="80" uly="862" lrx="582" lry="876" />
+                  <zone xml:id="riga14art2" ulx="75" uly="882" lrx="581" lry="894" />
+                  <zone xml:id="riga15art2" ulx="79" uly="904" lrx="585" lry="918" />
+                  <zone xml:id="riga16art2" ulx="77" uly="923" lrx="589" lry="939" />
+                  <zone xml:id="riga17art2" ulx="77" uly="948" lrx="580" lry="960" />
+                  <zone xml:id="riga18art2" ulx="77" uly="968" lrx="586" lry="982" />
+                  <zone xml:id="riga19art2" ulx="76" uly="990" lrx="587" lry="1004" />
+                  <zone xml:id="riga20art2" ulx="76" uly="1013" lrx="583" lry="1026" />
+                  <zone xml:id="riga21art2" ulx="75" uly="1034" lrx="585" lry="1045" />
+                  <zone xml:id="riga22art2" ulx="75" uly="1055" lrx="583" lry="1067" />
+                  <zone xml:id="riga23art2" ulx="79" uly="1072" lrx="588" lry="1088" />
+                  <zone xml:id="riga24art2" ulx="77" uly="1098" lrx="587" lry="1115" />
+                  <zone xml:id="riga25art2" ulx="76" uly="1118" lrx="583" lry="1130" />
+                  <zone xml:id="riga26art2" ulx="77" uly="1139" lrx="589" lry="1153" />
+                  <zone xml:id="riga27art2" ulx="76" uly="1161" lrx="583" lry="1174" />
+                  <zone xml:id="riga28art2" ulx="75" uly="1179" lrx="586" lry="1196" />
+                  <zone xml:id="riga29art2" ulx="77" uly="1204" lrx="583" lry="1216" />
+                  <zone xml:id="riga30art2" ulx="75" uly="1221" lrx="591" lry="1239" />
+                  <zone xml:id="riga31art2" ulx="75" uly="1246" lrx="584" lry="1262" />
+                  <zone xml:id="riga32art2" ulx="73" uly="1266" lrx="585" lry="1281" />
+                  <zone xml:id="riga33art2" ulx="75" uly="1288" lrx="589" lry="1304" />
+                  <zone xml:id="riga34art2" ulx="75" uly="1309" lrx="587" lry="1320" />
+                  <zone xml:id="riga35art2" ulx="77" uly="1328" lrx="587" lry="1344" />
+                  <zone xml:id="riga36art2" ulx="78" uly="1348" lrx="585" lry="1369" />
+                  <zone xml:id="riga37art2" ulx="78" uly="1369" lrx="584" lry="1385" />
+                  <zone xml:id="riga38art2" ulx="78" uly="1397" lrx="586" lry="1408" />
+                  <zone xml:id="riga39art2" ulx="77" uly="1412" lrx="589" lry="1431" />
+                  <zone xml:id="riga40art2" ulx="79" uly="1434" lrx="591" lry="1450" />
+                  <zone xml:id="riga41art2" ulx="80" uly="1455" lrx="585" lry="1472" />
+                  <zone xml:id="riga42art2" ulx="83" uly="1475" lrx="588" lry="1493" />
+                  <zone xml:id="riga43art2" ulx="81" uly="1500" lrx="587" lry="1512" />
+                  <zone xml:id="riga44art2" ulx="597" uly="88" lrx="1093" lry="105" />
+                  <zone xml:id="riga45art2" ulx="598" uly="112" lrx="1093" lry="127" />
+                  <zone xml:id="riga46art2" ulx="600" uly="133" lrx="1097" lry="150" />
+                  <zone xml:id="riga47art2" ulx="602" uly="155" lrx="1101" lry="167" />
+                  <zone xml:id="riga48art2" ulx="600" uly="176" lrx="1097" lry="189" />
+                  <zone xml:id="riga49art2" ulx="597" uly="197" lrx="1097" lry="213" />
+                  <zone xml:id="riga50art2" ulx="600" uly="219" lrx="1097" lry="233" />
+                  <zone xml:id="riga51art2" ulx="601" uly="240" lrx="1097" lry="257" />
+                  <zone xml:id="riga52art2" ulx="601" uly="259" lrx="1099" lry="274" />
+                  <zone xml:id="riga53art2" ulx="602" uly="280" lrx="1094" lry="298" />
+                  <zone xml:id="riga54art2" ulx="601" uly="305" lrx="1102" lry="322" />
+                  <zone xml:id="riga55art2" ulx="597" uly="326" lrx="1102" lry="344" />
+                  <zone xml:id="riga56art2" ulx="602" uly="349" lrx="1095" lry="362" />
+                  <zone xml:id="riga57art2" ulx="604" uly="370" lrx="1099" lry="382" />
+                  <zone xml:id="riga58art2" ulx="596" uly="390" lrx="1095" lry="404" />
+                  <zone xml:id="riga59art2" ulx="600" uly="415" lrx="1097" lry="426" />
+                  <zone xml:id="riga60art2" ulx="599" uly="434" lrx="1098" lry="445" />
+                  <zone xml:id="riga61art2" ulx="595" uly="457" lrx="830" lry="468" />
+                  <zone xml:id="riga62art2" ulx="625" uly="474" lrx="1099" lry="490" />
+                  <zone xml:id="riga63art2" ulx="599" uly="502" lrx="1101" lry="512" />
+                  <zone xml:id="riga64art2" ulx="600" uly="521" lrx="1102" lry="534" />
+                  <zone xml:id="riga65art2" ulx="598" uly="540" lrx="1105" lry="554" />
+                  <zone xml:id="riga66art2" ulx="599" uly="563" lrx="1102" lry="577" />
+                  <zone xml:id="riga67art2" ulx="599" uly="584" lrx="1098" lry="598" />
+                  <zone xml:id="riga68art2" ulx="597" uly="604" lrx="1098" lry="618" />
+                  <zone xml:id="riga69art2" ulx="600" uly="628" lrx="1104" lry="639" />
+                  <zone xml:id="riga70art2" ulx="600" uly="648" lrx="1097" lry="660" />
+                  <zone xml:id="riga71art2" ulx="604" uly="671" lrx="1101" lry="681" />
+                  <zone xml:id="riga72art2" ulx="599" uly="691" lrx="1103" lry="704" />
+                  <zone xml:id="riga73art2" ulx="601" uly="712" lrx="1101" lry="725" />
+                  <zone xml:id="riga74art2" ulx="603" uly="732" lrx="1097" lry="747" />
+                  <zone xml:id="riga75art2" ulx="599" uly="756" lrx="1099" lry="772" />
+                  <zone xml:id="riga76art2" ulx="600" uly="778" lrx="1101" lry="790" />
+                  <zone xml:id="riga77art2" ulx="603" uly="798" lrx="1094" lry="810" />
+                  <zone xml:id="riga78art2" ulx="600" uly="816" lrx="1099" lry="836" />
+                  <zone xml:id="riga79art2" ulx="600" uly="842" lrx="1099" lry="854" />
+                  <zone xml:id="riga80art2" ulx="601" uly="861" lrx="1101" lry="873" />
+                  <zone xml:id="riga81art2" ulx="601" uly="884" lrx="1099" lry="897" />
+                  <zone xml:id="riga82art2" ulx="601" uly="903" lrx="1099" lry="919" />
+                  <zone xml:id="riga83art2" ulx="602" uly="924" lrx="1097" lry="939" />
+                  <zone xml:id="riga84art2" ulx="603" uly="946" lrx="1103" lry="958" />
+                  <zone xml:id="riga85art2" ulx="599" uly="969" lrx="1103" lry="982" />
+                  <zone xml:id="riga86art2" ulx="599" uly="991" lrx="1101" lry="1004" />
+                  <zone xml:id="riga87art2" ulx="603" uly="1015" lrx="1103" lry="1024" />
+                  <zone xml:id="riga88art2" ulx="599" uly="1036" lrx="1107" lry="1048" />
+                  <zone xml:id="riga89art2" ulx="599" uly="1058" lrx="1102" lry="1068" />
+                  <zone xml:id="riga90art2" ulx="599" uly="1077" lrx="1102" lry="1088" />
+                  <zone xml:id="riga91art2" ulx="601" uly="1098" lrx="1107" lry="1114" />
+                  <zone xml:id="riga92art2" ulx="599" uly="1120" lrx="1104" lry="1133" />
+                  <zone xml:id="riga93art2" ulx="601" uly="1142" lrx="1099" lry="1156" />
+                  <zone xml:id="riga94art2" ulx="601" uly="1162" lrx="1099" lry="1173" />
+                  <zone xml:id="riga95art2" ulx="603" uly="1181" lrx="1102" lry="1197" />
+                  <zone xml:id="riga96art2" ulx="597" uly="1204" lrx="1097" lry="1216" />
+                  <zone xml:id="riga97art2" ulx="605" uly="1224" lrx="1097" lry="1241" />
+                  <zone xml:id="riga98art2" ulx="603" uly="1247" lrx="1102" lry="1264" />
+                  <zone xml:id="riga99art2" ulx="598" uly="1266" lrx="1105" lry="1283" />
+                  <zone xml:id="riga100art2" ulx="601" uly="1289" lrx="767" lry="1300" />
+                  <zone xml:id="riga101art2" ulx="625" uly="1307" lrx="1101" lry="1326" />
+                  <zone xml:id="riga102art2" ulx="605" uly="1329" lrx="1097" lry="1345" />
+                  <zone xml:id="riga103art2" ulx="603" uly="1352" lrx="1090" lry="1367" />
+                  <zone xml:id="riga104art2" ulx="603" uly="1372" lrx="1097" lry="1384" />
+                  <zone xml:id="riga105art2" ulx="603" uly="1395" lrx="1106" lry="1410" />
+                  <zone xml:id="riga106art2" ulx="600" uly="1416" lrx="1094" lry="1431" />
+                  <zone xml:id="riga107art2" ulx="601" uly="1439" lrx="1096" lry="1452" />
+                  <zone xml:id="riga108art2" ulx="605" uly="1462" lrx="1099" lry="1471" />
+                  <zone xml:id="riga109art2" ulx="602" uly="1482" lrx="1101" lry="1491" />
+                  <zone xml:id="riga110art2" ulx="602" uly="1503" lrx="1095" lry="1514" />
+
+            </surface>
+
+            <!--PAGINA 367-->
+
+
+            <surface xml:id="pag367" n="367">
+                  <graphic url='Vol5-1880-2-S1-F126_page-0005.jpg' width='1157.666666px' height='1653.666666px' />
+                  <zone xml:id="riga111art2" ulx="56" uly="99" lrx="566" lry="114" />
+                  <zone xml:id="riga112art2" ulx="61" uly="121" lrx="561" lry="130" />
+                  <zone xml:id="riga113art2" ulx="61" uly="141" lrx="568" lry="155" />
+                  <zone xml:id="riga114art2" ulx="58" uly="163" lrx="565" lry="180" />
+                  <zone xml:id="riga115art2" ulx="62" uly="188" lrx="568" lry="200" />
+                  <zone xml:id="riga116art2" ulx="63" uly="206" lrx="561" lry="220" />
+                  <zone xml:id="riga117art2" ulx="61" uly="230" lrx="565" lry="242" />
+                  <zone xml:id="riga118art2" ulx="61" uly="248" lrx="559" lry="263" />
+                  <zone xml:id="riga119art2" ulx="62" uly="270" lrx="562" lry="286" />
+                  <zone xml:id="riga120art2" ulx="59" uly="292" lrx="561" lry="306" />
+                  <zone xml:id="riga121art2" ulx="61" uly="315" lrx="561" lry="330" />
+                  <zone xml:id="riga122art2" ulx="64" uly="335" lrx="569" lry="352" />
+                  <zone xml:id="riga123art2" ulx="62" uly="355" lrx="565" lry="367" />
+                  <zone xml:id="riga124art2" ulx="63" uly="378" lrx="568" lry="393" />
+                  <zone xml:id="riga125art2" ulx="61" uly="400" lrx="565" lry="416" />
+                  <zone xml:id="riga126art2" ulx="59" uly="423" lrx="565" lry="439" />
+                  <zone xml:id="riga127art2" ulx="63" uly="443" lrx="565" lry="460" />
+                  <zone xml:id="riga128art2" ulx="61" uly="464" lrx="573" lry="478" />
+                  <zone xml:id="riga129art2" ulx="59" uly="485" lrx="199" lry="496" />
+                  <zone xml:id="riga130art2" ulx="85" uly="502" lrx="567" lry="518" />
+                  <zone xml:id="riga131art2" ulx="61" uly="526" lrx="563" lry="538" />
+                  <zone xml:id="riga132art2" ulx="64" uly="546" lrx="562" lry="562" />
+                  <zone xml:id="riga133art2" ulx="57" uly="571" lrx="563" lry="582" />
+                  <zone xml:id="riga134art2" ulx="63" uly="590" lrx="563" lry="608" />
+                  <zone xml:id="riga135art2" ulx="65" uly="614" lrx="560" lry="622" />
+                  <zone xml:id="riga136art2" ulx="65" uly="635" lrx="563" lry="647" />
+                  <zone xml:id="riga137art2" ulx="63" uly="655" lrx="569" lry="669" />
+                  <zone xml:id="riga138art2" ulx="66" uly="678" lrx="571" lry="690" />
+                  <zone xml:id="riga139art2" ulx="58" uly="698" lrx="566" lry="712" />
+                  <zone xml:id="riga140art2" ulx="57" uly="717" lrx="567" lry="734" />
+                  <zone xml:id="riga141art2" ulx="64" uly="741" lrx="568" lry="755" />
+                  <zone xml:id="riga142art2" ulx="63" uly="760" lrx="563" lry="776" />
+                  <zone xml:id="riga143art2" ulx="62" uly="788" lrx="566" lry="802" />
+                  <zone xml:id="riga144art2" ulx="57" uly="806" lrx="565" lry="822" />
+                  <zone xml:id="riga145art2" ulx="65" uly="830" lrx="363" lry="842" />
+                  <zone xml:id="riga146art2" ulx="89" uly="848" lrx="568" lry="864" />
+                  <zone xml:id="riga147art2" ulx="59" uly="865" lrx="565" lry="884" />
+                  <zone xml:id="riga148art2" ulx="61" uly="891" lrx="567" lry="905" />
+                  <zone xml:id="riga149art2" ulx="61" uly="912" lrx="569" lry="928" />
+                  <zone xml:id="riga150art2" ulx="61" uly="938" lrx="573" lry="950" />
+                  <zone xml:id="riga151art2" ulx="60" uly="956" lrx="571" lry="972" />
+                  <zone xml:id="riga152art2" ulx="64" uly="978" lrx="569" lry="991" />
+                  <zone xml:id="riga153art2" ulx="64" uly="998" lrx="575" lry="1013" />
+                  <zone xml:id="riga154art2" ulx="63" uly="1021" lrx="570" lry="1036" />
+                  <zone xml:id="riga155art2" ulx="65" uly="1042" lrx="570" lry="1058" />
+                  <zone xml:id="riga156art2" ulx="62" uly="1064" lrx="573" lry="1080" />
+                  <zone xml:id="riga157art2" ulx="62" uly="1088" lrx="575" lry="1098" />
+                  <zone xml:id="riga158art2" ulx="63" uly="1102" lrx="567" lry="1124" />
+                  <zone xml:id="riga159art2" ulx="65" uly="1129" lrx="566" lry="1146" />
+                  <zone xml:id="riga160art2" ulx="64" uly="1150" lrx="568" lry="1163" />
+                  <zone xml:id="riga161art2" ulx="61" uly="1172" lrx="565" lry="1183" />
+                  <zone xml:id="riga162art2" ulx="62" uly="1192" lrx="570" lry="1207" />
+                  <zone xml:id="riga163art2" ulx="60" uly="1214" lrx="571" lry="1232" />
+                  <zone xml:id="riga164art2" ulx="61" uly="1238" lrx="568" lry="1248" />
+                  <zone xml:id="riga165art2" ulx="61" uly="1254" lrx="570" lry="1271" />
+                  <zone xml:id="riga166art2" ulx="62" uly="1275" lrx="569" lry="1290" />
+                  <zone xml:id="riga167art2" ulx="63" uly="1296" lrx="568" lry="1314" />
+                  <zone xml:id="riga168art2" ulx="63" uly="1323" lrx="569" lry="1336" />
+                  <zone xml:id="riga169art2" ulx="65" uly="1341" lrx="565" lry="1362" />
+                  <zone xml:id="riga170art2" ulx="67" uly="1364" lrx="573" lry="1378" />
+                  <zone xml:id="riga171art2" ulx="63" uly="1386" lrx="571" lry="1395" />
+                  <zone xml:id="riga172art2" ulx="65" uly="1409" lrx="567" lry="1421" />
+                  <zone xml:id="riga173art2" ulx="61" uly="1427" lrx="569" lry="1442" />
+                  <zone xml:id="riga174art2" ulx="66" uly="1447" lrx="567" lry="1462" />
+                  <zone xml:id="riga175art2" ulx="66" uly="1472" lrx="569" lry="1485" />
+                  <zone xml:id="riga176art2" ulx="63" uly="1491" lrx="571" lry="1504" />
+                  <zone xml:id="riga177art2" ulx="67" uly="1512" lrx="572" lry="1522" />
+                  <zone xml:id="riga178art2" ulx="579" uly="100" lrx="1086" lry="111" />
+                  <zone xml:id="riga179art2" ulx="581" uly="118" lrx="1084" lry="136" />
+                  <zone xml:id="riga180art2" ulx="580" uly="142" lrx="1087" lry="157" />
+                  <zone xml:id="riga181art2" ulx="580" uly="162" lrx="1084" lry="176" />
+                  <zone xml:id="riga182art2" ulx="580" uly="184" lrx="1083" lry="196" />
+                  <zone xml:id="riga183art2" ulx="579" uly="208" lrx="1086" lry="222" />
+                  <zone xml:id="riga184art2" ulx="578" uly="227" lrx="1085" lry="240" />
+                  <zone xml:id="riga185art2" ulx="579" uly="254" lrx="1083" lry="266" />
+                  <zone xml:id="riga186art2" ulx="578" uly="271" lrx="1096" lry="284" />
+                  <zone xml:id="riga187art2" ulx="604" uly="292" lrx="1087" lry="307" />
+                  <zone xml:id="riga188art2" ulx="577" uly="313" lrx="1082" lry="327" />
+                  <zone xml:id="riga189art2" ulx="577" uly="330" lrx="1081" lry="349" />
+                  <zone xml:id="riga190art2" ulx="579" uly="355" lrx="1088" lry="371" />
+                  <zone xml:id="riga191art2" ulx="579" uly="375" lrx="1088" lry="392" />
+                  <zone xml:id="riga192art2" ulx="581" uly="400" lrx="1092" lry="416" />
+                  <zone xml:id="riga193art2" ulx="581" uly="423" lrx="1087" lry="433" />
+                  <zone xml:id="riga194art2" ulx="581" uly="444" lrx="1086" lry="457" />
+                  <zone xml:id="riga195art2" ulx="582" uly="464" lrx="1093" lry="475" />
+                  <zone xml:id="riga196art2" ulx="579" uly="487" lrx="1085" lry="497" />
+                  <zone xml:id="riga197art2" ulx="575" uly="508" lrx="1099" lry="520" />
+                  <zone xml:id="riga198art2" ulx="583" uly="527" lrx="1087" lry="542" />
+                  <zone xml:id="riga199art2" ulx="583" uly="554" lrx="1086" lry="564" />
+                  <zone xml:id="riga200art2" ulx="581" uly="575" lrx="1089" lry="585" />
+                  <zone xml:id="riga201art2" ulx="580" uly="594" lrx="1085" lry="605" />
+                  <zone xml:id="riga202art2" ulx="582" uly="613" lrx="1092" lry="626" />
+                  <zone xml:id="riga203art2" ulx="587" uly="635" lrx="1091" lry="646" />
+                  <zone xml:id="riga204art2" ulx="581" uly="652" lrx="1089" lry="668" />
+                  <zone xml:id="riga205art2" ulx="584" uly="677" lrx="1088" lry="692" />
+                  <zone xml:id="riga206art2" ulx="579" uly="699" lrx="1096" lry="711" />
+                  <zone xml:id="riga207art2" ulx="583" uly="720" lrx="1091" lry="734" />
+                  <zone xml:id="riga208art2" ulx="583" uly="740" lrx="1090" lry="750" />
+                  <zone xml:id="riga209art2" ulx="582" uly="760" lrx="1093" lry="778" />
+                  <zone xml:id="riga210art2" ulx="587" uly="784" lrx="1091" lry="797" />
+                  <zone xml:id="riga211art2" ulx="585" uly="806" lrx="1092" lry="818" />
+                  <zone xml:id="riga212art2" ulx="581" uly="825" lrx="1091" lry="840" />
+                  <zone xml:id="riga213art2" ulx="580" uly="848" lrx="1017" lry="859" />
+                  <zone xml:id="riga214art2" ulx="609" uly="868" lrx="1095" lry="884" />
+                  <zone xml:id="riga215art2" ulx="584" uly="891" lrx="1088" lry="905" />
+                  <zone xml:id="riga216art2" ulx="584" uly="912" lrx="1092" lry="926" />
+                  <zone xml:id="riga217art2" ulx="583" uly="936" lrx="1088" lry="947" />
+                  <zone xml:id="riga218art2" ulx="581" uly="956" lrx="1086" lry="970" />
+                  <zone xml:id="riga219art2" ulx="583" uly="976" lrx="1089" lry="990" />
+                  <zone xml:id="riga220art2" ulx="583" uly="996" lrx="1089" lry="1015" />
+                  <zone xml:id="riga221art2" ulx="585" uly="1020" lrx="1089" lry="1034" />
+                  <zone xml:id="riga222art2" ulx="581" uly="1040" lrx="1090" lry="1058" />
+                  <zone xml:id="riga223art2" ulx="583" uly="1062" lrx="1088" lry="1076" />
+                  <zone xml:id="riga224art2" ulx="585" uly="1082" lrx="1097" lry="1099" />
+                  <zone xml:id="riga225art2" ulx="583" uly="1106" lrx="1092" lry="1122" />
+                  <zone xml:id="riga226art2" ulx="583" uly="1128" lrx="1098" lry="1142" />
+                  <zone xml:id="riga227art2" ulx="581" uly="1146" lrx="1089" lry="1161" />
+                  <zone xml:id="riga228art2" ulx="581" uly="1166" lrx="1088" lry="1180" />
+                  <zone xml:id="riga229art2" ulx="585" uly="1189" lrx="1087" lry="1205" />
+                  <zone xml:id="riga230art2" ulx="581" uly="1212" lrx="1095" lry="1224" />
+                  <zone xml:id="riga231art2" ulx="586" uly="1237" lrx="1089" lry="1246" />
+                  <zone xml:id="riga232art2" ulx="585" uly="1254" lrx="1089" lry="1268" />
+                  <zone xml:id="riga233art2" ulx="583" uly="1272" lrx="1093" lry="1286" />
+                  <zone xml:id="riga234art2" ulx="589" uly="1296" lrx="1089" lry="1313" />
+                  <zone xml:id="riga235art2" ulx="586" uly="1318" lrx="1089" lry="1335" />
+                  <zone xml:id="riga236art2" ulx="601" uly="1360" lrx="1098" lry="1372" />
+                  <zone xml:id="riga237art2" ulx="585" uly="1378" lrx="1093" lry="1392" />
+                  <zone xml:id="riga238art2" ulx="584" uly="1402" lrx="1089" lry="1410" />
+                  <zone xml:id="riga239art2" ulx="584" uly="1422" lrx="1099" lry="1432" />
+                  <zone xml:id="riga240art2" ulx="581" uly="1440" lrx="1092" lry="1449" />
+                  <zone xml:id="riga241art2" ulx="585" uly="1456" lrx="1085" lry="1469" />
+                  <zone xml:id="riga242art2" ulx="581" uly="1478" lrx="1091" lry="1489" />
+                  <zone xml:id="riga243art2" ulx="582" uly="1498" lrx="1091" lry="1508" />
+                  <zone xml:id="riga244art2" ulx="582" uly="1517" lrx="950" lry="1526" />
+
+
+
+
+            </surface>
+
+            <!--PAGINA 368-->
+            <surface xml:id="pag368" n="368">
+                  <graphic url='Vol5-1880-2-S1-F126_page-0006.jpg' width='1171.222222px' height='1684.222222px' />
+                  <zone xml:id="riga245art2" ulx="116" uly="125" lrx="626" lry="139" />
+                  <zone xml:id="riga246art2" ulx="109" uly="144" lrx="630" lry="161" />
+                  <zone xml:id="riga247art2" ulx="116" uly="169" lrx="622" lry="180" />
+                  <zone xml:id="riga248art2" ulx="107" uly="190" lrx="623" lry="201" />
+                  <zone xml:id="riga249art2" ulx="107" uly="209" lrx="425" lry="224" />
+            </surface>
+
+            <!--PAGINA 379-->
+            <surface xml:id="pag379" n="379">
+                  <graphic url='Vol5-1880-2-S1-F126-16-20_page-0007.jpg' width='1143.222222px' height='1712.222222px' />
+                  <zone xml:id="riga1biblio1" ulx="53" uly="225" lrx="565" lry="236" />
+                  <zone xml:id="riga2biblio1" ulx="85" uly="248" lrx="328" lry="259" />
+                  <zone xml:id="riga3biblio1" ulx="79" uly="267" lrx="565" lry="286" />
+                  <zone xml:id="riga4biblio1" ulx="59" uly="291" lrx="563" lry="306" />
+                  <zone xml:id="riga5biblio1" ulx="59" uly="317" lrx="565" lry="329" />
+                  <zone xml:id="riga6biblio1" ulx="60" uly="338" lrx="567" lry="346" />
+                  <zone xml:id="riga7biblio1" ulx="60" uly="357" lrx="570" lry="374" />
+                  <zone xml:id="riga8biblio1" ulx="56" uly="381" lrx="569" lry="394" />
+                  <zone xml:id="riga9biblio1" ulx="57" uly="401" lrx="563" lry="411" />
+                  <zone xml:id="riga10biblio1" ulx="60" uly="420" lrx="562" lry="435" />
+                  <zone xml:id="riga11biblio1" ulx="56" uly="442" lrx="567" lry="455" />
+                  <zone xml:id="riga12biblio1" ulx="60" uly="464" lrx="570" lry="474" />
+                  <zone xml:id="riga13biblio1" ulx="52" uly="481" lrx="576" lry="499" />
+                  <zone xml:id="riga14biblio1" ulx="54" uly="511" lrx="571" lry="519" />
+                  <zone xml:id="riga15biblio1" ulx="62" uly="531" lrx="568" lry="537" />
+                  <zone xml:id="riga16biblio1" ulx="59" uly="548" lrx="571" lry="559" />
+                  <zone xml:id="riga17biblio1" ulx="60" uly="567" lrx="570" lry="582" />
+                  <zone xml:id="riga18biblio1" ulx="55" uly="590" lrx="565" lry="606" />
+                  <zone xml:id="riga19biblio1" ulx="59" uly="609" lrx="565" lry="628" />
+                  <zone xml:id="riga20biblio1" ulx="61" uly="633" lrx="568" lry="647" />
+                  <zone xml:id="riga21biblio1" ulx="57" uly="653" lrx="569" lry="670" />
+                  <zone xml:id="riga22biblio1" ulx="60" uly="675" lrx="570" lry="687" />
+                  <zone xml:id="riga23biblio1" ulx="59" uly="697" lrx="571" lry="715" />
+                  <zone xml:id="riga24biblio1" ulx="61" uly="723" lrx="569" lry="732" />
+                  <zone xml:id="riga25biblio1" ulx="61" uly="738" lrx="573" lry="752" />
+                  <zone xml:id="riga26biblio1" ulx="65" uly="764" lrx="570" lry="777" />
+                  <zone xml:id="riga27biblio1" ulx="63" uly="785" lrx="563" lry="794" />
+                  <zone xml:id="riga28biblio1" ulx="61" uly="806" lrx="568" lry="817" />
+                  <zone xml:id="riga29biblio1" ulx="60" uly="826" lrx="572" lry="847" />
+                  <zone xml:id="riga30biblio1" ulx="65" uly="850" lrx="568" lry="860" />
+                  <zone xml:id="riga31biblio1" ulx="59" uly="871" lrx="574" lry="882" />
+                  <zone xml:id="riga32biblio1" ulx="58" uly="889" lrx="257" lry="903" />
+                  <zone xml:id="riga33biblio1" ulx="88" uly="913" lrx="569" lry="925" />
+                  <zone xml:id="riga34biblio1" ulx="64" uly="936" lrx="567" lry="946" />
+                  <zone xml:id="riga35biblio1" ulx="61" uly="950" lrx="573" lry="967" />
+                  <zone xml:id="riga36biblio1" ulx="63" uly="972" lrx="567" lry="989" />
+                  <zone xml:id="riga37biblio1" ulx="65" uly="994" lrx="575" lry="1008" />
+                  <zone xml:id="riga38biblio1" ulx="64" uly="1015" lrx="568" lry="1030" />
+                  <zone xml:id="riga39biblio1" ulx="64" uly="1036" lrx="574" lry="1051" />
+                  <zone xml:id="riga40biblio1" ulx="61" uly="1062" lrx="574" lry="1074" />
+                  <zone xml:id="riga41biblio1" ulx="64" uly="1082" lrx="568" lry="1093" />
+                  <zone xml:id="riga42biblio1" ulx="61" uly="1104" lrx="574" lry="1118" />
+                  <zone xml:id="riga43biblio1" ulx="59" uly="1126" lrx="576" lry="1135" />
+                  <zone xml:id="riga44biblio1" ulx="59" uly="1141" lrx="572" lry="1157" />
+                  <zone xml:id="riga45biblio1" ulx="63" uly="1165" lrx="572" lry="1176" />
+                  <zone xml:id="riga46biblio1" ulx="64" uly="1189" lrx="574" lry="1200" />
+                  <zone xml:id="riga47biblio1" ulx="63" uly="1208" lrx="573" lry="1221" />
+                  <zone xml:id="riga48biblio1" ulx="63" uly="1230" lrx="358" lry="1245" />
+                  <zone xml:id="riga49biblio1" ulx="83" uly="1249" lrx="578" lry="1264" />
+                  <zone xml:id="riga50biblio1" ulx="70" uly="1277" lrx="572" lry="1285" />
+                  <zone xml:id="riga51biblio1" ulx="65" uly="1293" lrx="572" lry="1310" />
+                  <zone xml:id="riga52biblio1" ulx="60" uly="1317" lrx="575" lry="1328" />
+                  <zone xml:id="riga53biblio1" ulx="67" uly="1338" lrx="576" lry="1350" />
+                  <zone xml:id="riga54biblio1" ulx="67" uly="1358" lrx="573" lry="1372" />
+                  <zone xml:id="riga55biblio1" ulx="64" uly="1375" lrx="571" lry="1392" />
+                  <zone xml:id="riga56biblio1" ulx="68" uly="1398" lrx="315" lry="1412" />
+            </surface>
+
+            <!--PAGINA 379-->
+
+            <surface xml:id="bibliografia2_surface" n="379">
+                  <graphic url='Vol5-1880-2-S1-F126-16-20_page-0008.jpg' width='1145.222222px' height='1713.222222px' />
+                  <zone xml:id="riga1biblio2" ulx="63" uly="1441" lrx="579" lry="1457" />
+                  <zone xml:id="riga2biblio2" ulx="93" uly="1458" lrx="389" lry="1481" />
+                  <zone xml:id="riga3biblio2" ulx="85" uly="1491" lrx="579" lry="1507" />
+                  <zone xml:id="riga4biblio2" ulx="64" uly="1513" lrx="575" lry="1525" />
+                  <zone xml:id="riga5biblio2" ulx="581" uly="99" lrx="1085" lry="114" />
+                  <zone xml:id="riga6biblio2" ulx="579" uly="121" lrx="1086" lry="136" />
+                  <zone xml:id="riga7biblio2" ulx="578" uly="141" lrx="1090" lry="159" />
+                  <zone xml:id="riga8biblio2" ulx="580" uly="169" lrx="1082" lry="179" />
+                  <zone xml:id="riga9biblio2" ulx="580" uly="188" lrx="1090" lry="196" />
+                  <zone xml:id="riga10biblio2" ulx="578" uly="209" lrx="1092" lry="222" />
+                  <zone xml:id="riga11biblio2" ulx="582" uly="230" lrx="1083" lry="244" />
+                  <zone xml:id="riga12biblio2" ulx="576" uly="253" lrx="1086" lry="265" />
+                  <zone xml:id="riga13biblio2" ulx="581" uly="273" lrx="1090" lry="287" />
+                  <zone xml:id="riga14biblio2" ulx="582" uly="296" lrx="1092" lry="306" />
+                  <zone xml:id="riga15biblio2" ulx="581" uly="316" lrx="1087" lry="329" />
+                  <zone xml:id="riga16biblio2" ulx="578" uly="337" lrx="1092" lry="352" />
+                  <zone xml:id="riga17biblio2" ulx="578" uly="360" lrx="1090" lry="377" />
+                  <zone xml:id="riga18biblio2" ulx="578" uly="381" lrx="1098" lry="401" />
+                  <zone xml:id="riga19biblio2" ulx="582" uly="404" lrx="787" lry="416" />
+                  <zone xml:id="riga20biblio2" ulx="604" uly="426" lrx="1090" lry="441" />
+                  <zone xml:id="riga21biblio2" ulx="578" uly="439" lrx="1085" lry="462" />
+                  <zone xml:id="riga22biblio2" ulx="582" uly="467" lrx="1097" lry="482" />
+                  <zone xml:id="riga23biblio2" ulx="579" uly="488" lrx="1090" lry="503" />
+                  <zone xml:id="riga24biblio2" ulx="579" uly="508" lrx="1090" lry="522" />
+                  <zone xml:id="riga25biblio2" ulx="579" uly="528" lrx="1089" lry="543" />
+                  <zone xml:id="riga26biblio2" ulx="582" uly="549" lrx="1091" lry="563" />
+                  <zone xml:id="riga27biblio2" ulx="581" uly="571" lrx="1090" lry="587" />
+                  <zone xml:id="riga28biblio2" ulx="581" uly="591" lrx="1090" lry="603" />
+                  <zone xml:id="riga29biblio2" ulx="586" uly="611" lrx="1090" lry="627" />
+                  <zone xml:id="riga30biblio2" ulx="581" uly="638" lrx="1088" lry="651" />
+                  <zone xml:id="riga31biblio2" ulx="584" uly="657" lrx="1094" lry="669" />
+                  <zone xml:id="riga32biblio2" ulx="581" uly="677" lrx="1090" lry="697" />
+                  <zone xml:id="riga33biblio2" ulx="581" uly="697" lrx="1092" lry="715" />
+                  <zone xml:id="riga34biblio2" ulx="585" uly="721" lrx="1090" lry="737" />
+                  <zone xml:id="riga35biblio2" ulx="580" uly="741" lrx="1100" lry="758" />
+                  <zone xml:id="riga36biblio2" ulx="587" uly="763" lrx="1092" lry="778" />
+                  <zone xml:id="riga37biblio2" ulx="585" uly="787" lrx="1094" lry="800" />
+                  <zone xml:id="riga38biblio2" ulx="583" uly="806" lrx="1096" lry="824" />
+                  <zone xml:id="riga39biblio2" ulx="582" uly="830" lrx="919" lry="844" />
+
+
+
+                  <zone xml:id="riga1not1" ulx="75" uly="132" lrx="276" lry="152" />
+                  <zone xml:id="riga2not1" ulx="94" uly="161" lrx="584" lry="169" />
+                  <zone xml:id="riga3not1" ulx="73" uly="177" lrx="582" lry="188" />
+                  <zone xml:id="riga4not1" ulx="74" uly="197" lrx="586" lry="209" />
+                  <zone xml:id="riga5not1" ulx="74" uly="217" lrx="186" lry="230" />
+                  <zone xml:id="riga6not1" ulx="84" uly="235" lrx="581" lry="246" />
+                  <zone xml:id="riga7not1" ulx="70" uly="252" lrx="582" lry="267" />
+                  <zone xml:id="riga8not1" ulx="69" uly="273" lrx="347" lry="285" />
+                  <zone xml:id="riga9not1" ulx="90" uly="296" lrx="582" lry="305" />
+                  <zone xml:id="riga10not1" ulx="71" uly="310" lrx="583" lry="321" />
+                  <zone xml:id="riga11not1" ulx="68" uly="327" lrx="230" lry="342" />
+                  <zone xml:id="riga12not1" ulx="92" uly="347" lrx="578" lry="361" />
+                  <zone xml:id="riga13not1" ulx="69" uly="369" lrx="586" lry="384" />
+                  <zone xml:id="riga14not1" ulx="66" uly="385" lrx="586" lry="400" />
+                  <zone xml:id="riga15not1" ulx="71" uly="409" lrx="175" lry="423" />
+
+                  <zone xml:id="riga1not2" ulx="61" uly="429" lrx="297" lry="449" />
+                  <zone xml:id="riga2not2" ulx="93" uly="457" lrx="581" lry="473" />
+                  <zone xml:id="riga3not2" ulx="70" uly="480" lrx="578" lry="488" />
+                  <zone xml:id="riga4not2" ulx="92" uly="496" lrx="583" lry="509" />
+                  <zone xml:id="riga5not2" ulx="71" uly="513" lrx="403" lry="528" />
+                  <zone xml:id="riga6not2" ulx="89" uly="536" lrx="584" lry="549" />
+                  <zone xml:id="riga7not2" ulx="73" uly="555" lrx="410" lry="568" />
+
+                  <zone xml:id="riga1not3" ulx="64" uly="583" lrx="316" lry="592" />
+                  <zone xml:id="riga2not3" ulx="91" uly="606" lrx="587" lry="619" />
+                  <zone xml:id="riga3not3" ulx="66" uly="627" lrx="585" lry="638" />
+                  <zone xml:id="riga4not3" ulx="66" uly="647" lrx="372" lry="658" />
+                  <zone xml:id="riga5not3" ulx="89" uly="664" lrx="579" lry="672" />
+                  <zone xml:id="riga6not3" ulx="66" uly="681" lrx="585" lry="696" />
+                  <zone xml:id="riga7not3" ulx="65" uly="704" lrx="364" lry="713" />
+                  <zone xml:id="riga8not3" ulx="92" uly="720" lrx="584" lry="736" />
+                  <zone xml:id="riga9not3" ulx="66" uly="739" lrx="576" lry="753" />
+                  <zone xml:id="riga10not3" ulx="68" uly="758" lrx="580" lry="774" />
+                  <zone xml:id="riga11not3" ulx="67" uly="779" lrx="586" lry="791" />
+                  <zone xml:id="riga12not3" ulx="68" uly="799" lrx="582" lry="809" />
+                  <zone xml:id="riga13not3" ulx="68" uly="823" lrx="580" lry="833" />
+                  <zone xml:id="riga14not3" ulx="66" uly="838" lrx="582" lry="848" />
+                  <zone xml:id="riga15not3" ulx="58" uly="857" lrx="168" lry="870" />
+                  <zone xml:id="riga16not3" ulx="88" uly="877" lrx="583" lry="886" />
+                  <zone xml:id="riga17not3" ulx="66" uly="890" lrx="434" lry="904" />
+                  <zone xml:id="riga18not3" ulx="91" uly="918" lrx="580" lry="924" />
+                  <zone xml:id="riga19not3" ulx="66" uly="934" lrx="582" lry="941" />
+                  <zone xml:id="riga20not3" ulx="67" uly="957" lrx="235" lry="968" />
+
+
+            </surface>
+
+      </facsimile>
+      <text>
+            <body>
+                  <div type="journal" org="composite">
+
+                        <!--ARTICOLO 1-->
+                        <div type="article" n="1" xml:lang="it">
+                              <pb n="1" facs="#articolo1" />
+                              <cb/>
+                              <head rend="uppercase">
+                                    <lb facs="#riga1_art1"/>
+L’elezione dell'ufficio di presidenza 
+                                    <lb facs="#riga2_art1"/>
+della camera.
+                              </head>
+
+                              <ab>
+                                    <lb facs="#riga3_art1"/>
+L’accordo dei <orgName>partiti</orgName>sull’elezione dell'
+                                    <persName>
+                                          <choice>
+                                                <abbr>on.</abbr>
+                                                <expan>
+                                                      <roleName>Onorevole</roleName>
+                                                </expan>
+                                          </choice>
+Farini</persName> a <roleName>Pre-<lb break="no"/>
+                              <lb facs="#riga4_art1"/>
+sidente della Camera</roleName>  veniva da tutti salutato come la spe-<lb break="no"/>
+                  <lb facs="#riga5_art1"/>
+ranza se non il principio di un’ era nuova negli annali del 
+                  <lb facs="#riga6_art1"/>
+nostro <orgName>Parlamento</orgName>. Sembrava che tutti i <orgName>partiti</orgName> fossero
+                  <lb facs="#riga7_art1"/>
+unanimi sulla necessità di smettere per sempre il sistema
+                  <lb facs="#riga8_art1"/>
+delle votazioni politiche fatte su questioni che non impli-<lb break="no"/>
+            <lb facs="#riga9_art1"/>
+cano diversità d’indirizzo e di principii tra le parti con-<lb break="no"/>
+      <lb facs="#riga10_art1"/>
+tendenti, e le quali non possono che avviluppare sempre più
+      <lb facs="#riga11_art1"/>
+la situazione parlamentare, senza dar mai modo nè al <roleName>Re</roleName>
+      <lb facs="#riga12_art1"/>
+nè alla <orgName>Camera</orgName> di costituire un Ministero forte, che nella 
+      <lb facs="#riga13_art1"/>
+coscienza della propria legittimità attinga il vigore di go-<lb break="no"/>
+<lb facs="#riga14_art1"/>
+vernare seriamente il paese. Ministeriali, Destra e Diss-<lb break="no"/>
+<lb facs="#riga15_art1"/>
+denti si erano finalmente convinti che, nella scelta del <roleName>Pre-<lb break="no"/>
+<lb facs="#riga16_art1"/>
+sidente</roleName>, quello che più importava era la ricerca di una
+<lb facs="#riga17_art1"/>
+persona la quale in sè riunisse le varie qualità morali ed
+<lb facs="#riga18_art1"/>
+intellettuali, che garantiscono una retta, imparziale ed effi-<lb break="no"/>
+<lb facs="#riga19_art1"/>
+cace direzione delle discussioni della <orgName>Camera</orgName>; che cioè si
+<lb facs="#riga20_art1"/>
+trattava di scegliersi veramente un <roleName>presidente</roleName>, e non di
+<lb facs="#riga21_art1"/>
+designare alla <orgName>Corona</orgName> il <roleName>presidente</roleName> di un venturo Ministero.
+<lb facs="#riga22_art1"/>
+Ma l’illusione è stata breve. Quello che si era stimato
+<lb facs="#riga23_art1"/>
+da tutti come dannoso e da evitarsi finché si trattava del
+<lb facs="#riga24_art1"/>
+<roleName>presidente</roleName>, divenne a un tratto legittimo ed utile nella vo-<lb break="no"/>
+<lb facs="#riga25_art1"/>
+tazione per la nomina dei <roleName>vice-presidenti</roleName> e delle altre ca-<lb break="no"/>
+<lb facs="#riga26_art1"/>
+riche dell’<orgName>ufficio presidenziale</orgName>. La Destra si coalizzò con i 
+<lb facs="#riga27_art1"/>
+dissidenti di Sinistra per dare uno scacco al <orgName>Ministero</orgName>,
+<lb facs="#riga28_art1"/>
+prima che cominciassero i lavori parlamentari. Il torto,
+<lb facs="#riga29_art1"/>
+bisogna dirlo, è stato di tutti, del <orgName>Ministero</orgName> come dei suoi 
+<lb facs="#riga30_art1"/>
+oppositori. Imperocché il <orgName>Ministero</orgName> si ricusava ad entrare
+<lb facs="#riga31_art1"/>
+in accordi con le varie opposizioni per lasciare ad ognuna
+<lb facs="#riga32_art1"/>
+quel numero di cariche che le competeva nelle mutate con-<lb break="no"/>
+<lb facs="#riga33_art1"/>
+dizioni della <orgName>Camera</orgName>, e alla ostinazione nel volersi accapar-<lb break="no"/>
+<lb facs="#riga34_art1"/>
+rare più di quanto equamente gli spettava, aggiunse la poca
+<lb facs="#riga35_art1"/>
+urbanità nei modi con cui accolse le profferte della Destra.
+<lb facs="#riga36_art1"/>
+Questa poi, per una questione di forma, ha ripetuto il poco
+<lb facs="#riga37_art1"/>
+lodevole esempio di un accordo con gli uomini più diversi
+<lb facs="#riga38_art1"/>
+da essa per principii e per indirizzo politico, e ha tentato
+<lb facs="#riga39_art1"/>
+di provocare così quella crisi, che i suoi propri capi dichia-<lb break="no"/>
+<lb facs="#riga40_art1"/>
+ravano a tutti essere in questo momento inopportuna.
+<lb facs="#riga41_art1"/>
+Che significato avrebbe invero una tal crisi in questo mo-<lb break="no"/>
+<lb facs="#riga42_art1"/>
+mento? Non certo che il paese vuole la Destra al governo.
+<lb facs="#riga43_art1"/>
+Essa non potrebbe aver altro effetto pratico senonchè di
+<lb facs="#riga44_art1"/>
+costringere il <orgName>partito ministeriale</orgName> ad accordarsi con i dissi-<lb break="no"/>
+<lb facs="#riga45_art1"/>
+denti, a procedere cioè, per forza se non per amore, a quella
+<lb facs="#riga46_art1"/>
+che i giornali chiamano la <hi rend="italic">riconciliazione</hi> della Sinistra.
+<lb facs="#riga47_art1"/>
+Quali possano essere i sentimenti di reciproca stima e sim-<lb break="no"/>
+<lb facs="#riga48_art1"/>
+patia e di cordialità che accompagnerebbero una siffatta
+<lb facs="#riga49_art1"/>
+riconciliazione forzata è facile giudicarlo. E non ci pare dav-<lb break="no"/>
+<lb facs="#riga50_art1"/>
+vero che la Destra possa onestamente desiderare un tale
+<lb facs="#riga51_art1"/>
+avvenimento, che arresta per un lungo avvenire quel pro-<lb break="no"/>
+<lb facs="#riga52_art1"/>
+ 
+cesso di epurazione del partito di Sinistra, il quale se inde-<lb break="no"/>
+<lb facs="#riga53_art1"/>
+boliva questo numericamente nella <orgName>Camera</orgName>, era però per il
+<lb facs="#riga54_art1"/>
+paese una efficace garanzia di moralità e di serietà nella
+<lb facs="#riga55_art1"/>
+condotta del governo. Il rimprovero maggiore che dai dis-<lb break="no"/>
+<lb facs="#riga56_art1"/>
+  
+sidenti veniva scagliato contro il <orgName>Ministero</orgName>era quello di
+<lb facs="#riga57_art1"/>
+essersi troppo avvicinato alla Destra con l’appoggiarsi 
+<lb facs="#riga58_art1"/>
+ 
+sui Centri, ed ecco che è la Destra stessa che lo risospinge
+<lb facs="#riga59_art1"/>
+ 
+nelle braccia della Sinistra più scapigliata e violenta.  
+
+<cb n="2" />
+<lb facs="#riga60_art1"/>
+Ma qual mai vantaggio può sperare la Destra da questa
+<lb facs="#riga61_art1"/>
+ 
+politica oscura e poco schietta? Quello forse di obbligare
+<lb facs="#riga62_art1"/>
+i Centri a venire a lei per reagire contro la riconciliazione
+<lb facs="#riga63_art1"/>
+delle Sinistre? Badi però, che le passioni umane c’entrano
+<lb facs="#riga64_art1"/>
+per molto in queste lotte partigiane; e che quegli stessi
+<lb facs="#riga65_art1"/>
+impulsi di irritazione e di antipatia che hanno ora spinto
+<lb facs="#riga66_art1"/>
+lei in una via che essa stessa condannava poche ore prima,
+<lb facs="#riga67_art1"/>
+possono impedire durevolmente quelle evoluzioni che par-<lb break="no"/>
+<lb facs="#riga68_art1"/>
+rebbero naturali a chi, dimenticando le passioni del cuore
+<lb facs="#riga69_art1"/>
+umano, non tenesse conto che degl’interessi o, meglio an-<lb break="no"/>
+<lb facs="#riga70_art1"/>
+cora, dei supposti programmi. In questo momento, all’in-<lb break="no"/>
+<lb facs="#riga71_art1"/>
+domani delle elezioni generali, e prima che si siano peranco
+<lb facs="#riga72_art1"/>
+iniziati i lavori parlamentari, il paese non capirebbe un
+<lb facs="#riga73_art1"/>
+accordo dei deputati di Centro con la Destra, e taccerebbe
+<lb facs="#riga74_art1"/>
+i primi di diserzione e di tradimento. E come sarebbe pos-<lb break="no"/>
+<lb facs="#riga75_art1"/>
+sibile ora un accordo siffatto, quando stanno dinanzi alla
+<lb facs="#riga76_art1"/>
+<orgName>Camera</orgName> le questioni dell’abolizione del macinato e della ri-<lb break="no"/>
+<lb facs="#riga77_art1"/>
+forma elettorale, nelle quali l’indirizzo dei due partiti è di-<lb break="no"/>
+<lb facs="#riga78_art1"/>
+verso, o almeno fu presentato come tale dinanzi ai comizi 
+<lb facs="#riga79_art1"/>
+elettorali, e così giudicato da essi ?
+<lb facs="#riga80_art1"/>
+Nè si dica che l’elezione unanime <persName>
+<choice>
+<abbr>on.</abbr>
+<expan>
+<roleName>Onorevole</roleName>
+</expan>
+</choice>
+                              Farini </persName> potrebbe
+<lb facs="#riga81_art1"/>
+dare un modo di uscire dalla presente confusione con il des-<lb break="no"/>
+<lb facs="#riga82_art1"/>
+gnare alla <orgName>Corona</orgName> l’ uomo che riscuote la fiducia dell’intera
+<lb facs="#riga83_art1"/>
+<orgName>Camera</orgName> come <roleName>Ministro</roleName>. Quella votazione sarebbe stata allora
+<lb facs="#riga84_art1"/>
+null’altro che un equivoco. Fu unanime appunto perchè era
+<lb facs="#riga85_art1"/>
+stabilito che non doveva essere affatto la designazione po-<lb break="no"/>
+<lb facs="#riga86_art1"/>
+litica di un <roleName>presidente del Consiglio</roleName>, ma invece soltanto la
+<lb facs="#riga87_art1"/>
+scelta di un buon <roleName>presidente della Camera</roleName>. Altrimenti non
+<lb facs="#riga88_art1"/>
+l’avrebbe votato la Destra, la quale mentre ha fiducia nel-<lb break="no"/>
+<lb facs="#riga89_art1"/>
+l’<persName>
+<choice>
+<abbr>on.</abbr>
+<expan>Onorevole</expan>
+</choice>
+Farini</persName>  come <roleName>presidente imparziale</roleName>, non può desiderarlo
+<lb facs="#riga90_art1"/>
+come <roleName>Capo del gabinetto</roleName>, lui che ha per ideale la riconci-<lb break="no"/>
+<lb facs="#riga91_art1"/>
+liazione di tutte le Sinistre. Nè certo avrebbero votato per
+<lb facs="#riga92_art1"/>
+lui i <roleName>ministeriali</roleName>, i quali, volendo evitare ogni crisi, non
+<lb facs="#riga93_art1"/>
+potevano voler designare chi dovesse raccogliere la succes-<lb break="no"/>
+<lb facs="#riga94_art1"/>
+sione del gabinetto attuale. Essi appunto dovevano deside-<lb break="no"/>
+<lb facs="#riga95_art1"/>
+rare di scansare i voti politici sopra questioni come queste,
+<lb facs="#riga96_art1"/>
+intorno alle quali soltanto è immaginabile un accordo tra
+<lb facs="#riga97_art1"/>
+elementi eterogenei come la Destra e i dissidenti.
+<lb facs="#riga98_art1"/>
+Onde non si saprebbe riassumere la situazione altrimenti
+<lb facs="#riga99_art1"/>
+che come una confusione generale. La Destra non si affer-<lb break="no"/>
+<lb facs="#riga100_art1"/>
+ma e non sa affermarsi che come negazione della Sinistra;
+<lb facs="#riga101_art1"/>
+la Sinistra non apparisce che come negazione della Destra;
+<lb facs="#riga102_art1"/>
+i concetti positivi, le idee, i programmi mancano affatto ai
+<lb facs="#riga103_art1"/>
+nostri <orgName>partiti</orgName>; quelli che vengono adottati per comodo, a
+<lb facs="#riga104_art1"/>
+un momento dato, sono formule a cui nessuno crede, a cui
+<lb facs="#riga105_art1"/>
+nessuno dà importanza e sulle quali tutti i <orgName>partiti</orgName> evitano
+<lb facs="#riga106_art1"/>
+con somma cura di dare un voto chiaro ed esplicito. E se-<lb break="no"/>
+<lb facs="#riga107_art1"/>
+guita intanto quel processo di disorganizzazione generale,
+<lb facs="#riga108_art1"/>
+che un bel giorno, se non si saprà provvedere in tempo,
+<lb facs="#riga109_art1"/>
+farà sì che tutto questo edifizio, apparentemente così solido
+<lb facs="#riga110_art1"/>
+e poderoso, possa cadoro a un tratto al minimo urto. Il
+<lb facs="#riga111_art1"/>
+paese guarda la <orgName>Camera</orgName> sfiduciato e dolente; esso cerca di
+<lb facs="#riga112_art1"/>
+mandarvi quegli uomini In cui ha più fede per senno,
+<lb facs="#riga113_art1"/>
+per vigore, per onestà e malgrado ciò non vede dalla
+<lb facs="#riga114_art1"/>
+loro riunione scaturire altri risultati che una babelica con-<lb break="no"/>
+<lb facs="#riga115_art1"/>
+fusione, e l’impotenza governativa; esso quindi si persuade
+<lb facs="#riga116_art1"/>
+che sono le istituzioni che sono viziate, e che da esse non
+<lb facs="#riga117_art1"/>
+può uscire nulla di buono. Onde mentre i <orgName>partiti</orgName> e i gruppi
+<lb facs="#riga118_art1"/>
+fanno miracoli di accortezza o di furberia nel combattersi 
+<lb facs="#riga119_art1"/>
+e demolirsi a vicenda, si prepara lontana la burrasca che
+
+<cb n="2" />
+
+<lb facs="#riga120_art1"/>
+potrebbe mettere a repentaglio le nostre istituzioni e le
+<lb facs="#riga121_art1"/>
+sorti stesse del paese.
+<lb facs="#riga122_art1"/>
+Noi facciamo caldo appello a tutti gli elementi meno
+<lb facs="#riga123_art1"/>
+partigiani, a tutti gli elementi nuovi e più giovani della
+<lb facs="#riga124_art1"/>
+nostra <orgName>Camera</orgName>, perchè, pur conservando ciascuno le proprie
+<lb facs="#riga125_art1"/>
+idee e il proprio indirizzo, si rifiutino, ogni volta che non
+<lb facs="#riga126_art1"/>
+si tratti di moralità e di onestà individuale, a dar voti po-<lb break="no"/>
+<lb facs="#riga127_art1"/>
+litici o di fiducia o sfiducia, e a provocare crisi sopra tutti 
+<lb facs="#riga128_art1"/>
+quegli argomenti che non implicano una questione sostan-<lb break="no"/>
+<lb facs="#riga129_art1"/>
+ziale di governo, ma soltanto formale, sopra tutte le que-<lb break="no"/>
+<lb facs="#riga130_art1"/>
+stioni personali oppure tecniche e non d’indirizzo gene-<lb break="no"/>
+<lb facs="#riga131_art1"/>
+rale e di principio. Noi non facciamo ora questione di que-<lb break="no"/>
+<lb facs="#riga132_art1"/>
+sto <orgName>Ministero</orgName> piuttostochè di un altro. Si tratta in genere 
+<lb facs="#riga133_art1"/>
+di creare quelle condizioni che rendano possibile la forma-<lb break="no"/>
+<lb facs="#riga134_art1"/>
+zione e la durata di un governo forte e liberale a un tem-<lb break="no"/>
+<lb facs="#riga135_art1"/>
+po; si tratta di elevare le lotte parlamentari ad un am-<lb break="no"/>
+<lb facs="#riga136_art1"/>
+biente più largo, più dignitoso e morale; di uscire insomma 
+<lb facs="#riga137_art1"/>
+da questa confusione fatale, che, per quanto dia spasso e
+<lb facs="#riga138_art1"/>
+sfogo alle meschine ambizioni ed alle grette passioni dei
+<lb facs="#riga139_art1"/>
+mediocri, va vieppiù abbassando la coscienza politica del 
+<lb facs="#riga140_art1"/>
+paese, screditando all’interno il principio stesso delle ist-<lb break="no"/>
+<lb facs="#riga141_art1"/>
+tuzioni rappresentative e liberali, e rendendoci all’estero il 
+<lb facs="#riga142_art1"/>
+ludibrio di tutti.
+
+</ab>
+</div>
+
+<!--ARTICOLO 2 -->
+<div type="article" n="2" xml:lang="it">
+<pb n="2" facs="articolo2" />
+<cb n="1"/>
+<head rend="uppercase">
+<lb facs="#riga1_art2" />
+      Il parlamentismo e l'amministrazione
+</head>
+<ab>
+<lb facs="#riga2_art2"/>
+Un notevole cambiamento di tendenze si va verificando,
+<lb facs="#riga3_art2"/>
+da qualche anno in qua, negli studi del diritto pubblico,
+<lb facs="#riga4_art2"/>
+e nei problemi che, in ordine al suo sviluppo progressivo, 
+<lb facs="#riga5_art2"/>
+si propongono gli uomini di Stato, nei governi parlamen-<lb break="no"/>
+<lb facs="#riga6_art2"/>
+tari. A qualificarlo con una frase sola, si potrebbe dire che
+<lb facs="#riga7_art2"/>
+il perfezionamento degli ordini politici si cerca ormai prin-<lb break="no"/>
+<lb facs="#riga8_art2"/>
+cipalmente nell’amministrazione, mentre prima si cercava 
+<lb facs="#riga9_art2"/>
+principalmente nella costituzione. V’è stato — ed era na-<lb break="no"/>
+<lb facs="#riga10_art2"/>
+turale — un tempo, in cui gli animi di tutti sul continente 
+<lb facs="#riga11_art2"/>
+europeo furono rivolti all’acquisto stabile delle forme par-<lb break="no"/>
+<lb facs="#riga12_art2"/>
+lamentari, quali apparivano nell’ultimo sviluppo raggiunto
+<lb facs="#riga13_art2"/>
+dal parlamentarismo inglese sul finire del secolo scorso, e
+<lb facs="#riga14_art2"/>
+secondo le esposizioni celebrate, ma d’altrettanto incom-<lb break="no"/>
+<lb facs="#riga15_art2"/>
+piute, che se ne fecero in quel tempo. Il problema, che
+<lb facs="#riga16_art2"/>
+dominava su tutti gli altri, era il trovar modo di sostituire 
+<lb facs="#riga17_art2"/>
+alla monarchia assoluta la partecipazione, più o meno lar-<lb break="no"/>
+<lb facs="#riga18_art2"/>
+ga, dei governati nel governo. E parve risoluto col sancire
+<lb facs="#riga19_art2"/>
+nelle leggi fondamentali l’attuazione di due concetti politici, 
+<lb facs="#riga20_art2"/>
+che sono ï cardini del diritto pubblico vigente: la rappre-<lb break="no"/>
+<lb facs="#riga21_art2"/>
+sentanza elettorale e la responsabilità ministeriale. Dipoi 
+<lb facs="#riga22_art2"/>
+l’esperienza varia, fortunosa, disagiata, che non consente
+<lb facs="#riga23_art2"/>
+ancora a nessuno Stato dell’<placeName>Europa</placeName> continentale il vantare
+<lb facs="#riga24_art2"/>
+un assetto politico stabile e compiuto, ha diffuso nelle menti 
+<lb facs="#riga25_art2"/>
+il sospetto, che non bastasse, a garantire il miglior consegui-<lb break="no"/>
+<lb facs="#riga26_art2"/>
+mento dei fini dello Stato, l’imitazione di certi congegni. I 
+<lb facs="#riga27_art2"/>
+quali nel paese, dove agivano mirabilmente, compievano solo
+<lb facs="#riga28_art2"/>
+la funzione più appariscente di un organismo in sommo grado
+<lb facs="#riga29_art2"/>
+complesso, che s’era venuto sviluppando per secoli, e che vi-<lb break="no"/>
+<lb facs="#riga30_art2"/>
+veva per effetto della cooperazione armonica di altri organi,
+<lb facs="#riga31_art2"/>
+solo in apparenza secondari o intermedi. Nuovi studi, di 
+<lb facs="#riga32_art2"/>
+gran lunga più accurati e profondi, hanno chiarita fa na-<lb break="no"/>
+<lb facs="#riga33_art2"/>
+tura di questi organi, e rilevate due verità incontestabili:
+<lb facs="#riga34_art2"/>
+la prima, che il governo libero in <placeName>Inghilterra</placeName> è fondato 
+<lb facs="#riga35_art2"/>
+sopra l’unità organica della costituzione e dell’amministra-<lb break="no"/>
+<lb facs="#riga36_art2"/>
+zione — la seconda, che siffatta complessa unità era stata
+<lb facs="#riga37_art2"/>
+il risultato di uno sviluppo <foreign xml:lang="la" rend="italic">sui generis</foreign>, reso tale da speciali 
+<lb facs="#riga38_art2"/>
+condizioni storiche e topografiche. E da queste due verità
+<lb facs="#riga39_art2"/>
+si son tratti due criteri di applicazione per i bisogni degli
+<lb facs="#riga40_art2"/>
+Stati continentali : il primo, che, senza ricostituire l’unità 
+<lb facs="#riga41_art2"/>
+e l’armonia tra costituzione e amministrazione, la sostanza
+<lb facs="#riga42_art2"/>
+del governo libero non si sarebbe mai ridotta in atto — il
+<lb facs="#riga43_art2"/>
+secondo, che sarebbe vano tentare, a quest’effetto, una imi-<lb break="no"/>
+
+<cb n="2" />
+
+<lb facs="#riga44_art2"/>
+tazione minuta degli ordini vigenti in <placeName>Inghilterra</placeName> ; in quanto
+<lb facs="#riga45_art2"/>
+è possibile rifare un meccanismo, ma non è possibile rifare 
+<lb facs="#riga46_art2"/>
+   
+un organismo. D’altra parte nulla prova, che i fini della ga-<lb break="no"/>
+<lb facs="#riga47_art2"/>
+   
+rentia del diritto e del massimo sviluppo della civiltà della         
+<lb facs="#riga48_art2"/>
+ 
+nazione si debbano cercare per una sola via. Che anzi l’espe-<lb break="no"/>
+<lb facs="#riga49_art2"/>
+ 
+rienza dimostra non potersi prescindere — specialmente                  
+<lb facs="#riga50_art2"/>
+ 
+in fatto d’ordini amministrativi, che hanno tanta intima
+<lb facs="#riga51_art2"/>
+attinenza con tutta la vita sociale — dalla costituzione delle
+<lb facs="#riga52_art2"/>
+classi, dalla distribuzione delle ricchezze, dall’educazione
+<lb facs="#riga53_art2"/>
+del carattere, dallo consuetudini di certe istituzioni, dai
+<lb facs="#riga54_art2"/>
+precedenti giuridici e politici, che variano da nazione a
+<lb facs="#riga55_art2"/>
+nazione. In questo campo sono possibili successivi adatta-<lb break="no"/>
+<lb facs="#riga56_art2"/>
+menti, non innovamenti radicali. Laonde il problema più
+<lb facs="#riga57_art2"/>
+generale della politica degli Stati dell’<placeName>Europa</placeName> moderna si
+<lb facs="#riga58_art2"/>
+riduco al cercare i modi, per i quali i loro antichi istituti 
+<lb facs="#riga59_art2"/>
+amministrativi si possano gradatamente armonizzare col 
+<lb facs="#riga60_art2"/>
+governo parlamentare, in guisa da costituire un organismo
+<lb facs="#riga61_art2"/>
+compiutamente integrato.
+<lb facs="#riga62_art2"/>
+Vogliamo appunto porre in rilievo una delle facce di 
+<lb facs="#riga63_art2"/>
+questo problema multiforme e complesso. Negli Stati moderni 
+<lb facs="#riga64_art2"/>
+stanno di contro due fatti, di cui è possibile scorgere i lati
+<lb facs="#riga65_art2"/>
+buoni e i cattivi, ma non è dato negare l’importanza sempre
+<lb facs="#riga66_art2"/>
+crescente. Sono: da una parto la progressione continua, in
+<lb facs="#riga67_art2"/>
+estensione e in intensità, delle funzioni, sia dell’amministra-<lb break="no"/>
+<lb facs="#riga68_art2"/>
+zione centrale, sia dei corpi locali ; dall’altra il governo
+<lb facs="#riga69_art2"/>
+delle maggioranze, di elettori, e di eletti, o direttamente,
+<lb facs="#riga70_art2"/>
+o per via di rappresentanti. Con lo svilupparsi delle fun-<lb break="no"/>
+<lb facs="#riga71_art2"/>
+zioni amministrative crescono i rapporti tra le ammini-<lb break="no"/>
+<lb facs="#riga72_art2"/>
+strazioni e i singoli cittadini: sia che dipendano dal di-<lb break="no"/>
+<lb facs="#riga73_art2"/>
+ritto di questi a una partecipazione sempre più larga 
+<lb facs="#riga74_art2"/>
+nei governi ; sia che dipendano dal diritto di quelle a
+<lb facs="#riga75_art2"/>
+sottrarre ai singoli cittadini tutta quella quantità di forze 
+<lb facs="#riga76_art2"/>
+fisiche, mentali, economiche, eh’è necessaria alla soddisfa-<lb break="no"/>
+<lb facs="#riga77_art2"/>
+zione dei bisogni sociali. Col prevalere delle forine parla-<lb break="no"/>
+<lb facs="#riga78_art2"/>
+mentari e rappresentative si fa inevitabile la prevalenza
+<lb facs="#riga79_art2"/>
+nel governo dei partiti, o delle classi sociali, che dispon-<lb break="no"/>
+<lb facs="#riga80_art2"/>
+gono temporaneamente delle maggioranze degli elettori e 
+<lb facs="#riga81_art2"/>
+degli eletti. E ne deriva un continuo pericolo, che s’è già
+<lb facs="#riga82_art2"/>
+verificato come danno ragguardevole, nell’abuso probabile,
+<lb facs="#riga83_art2"/>
+date le tendenze della natura umana, dello enorme potere, 
+<lb facs="#riga84_art2"/>
+che i partiti, o le classi governanti esercitano per mezzo 
+<lb facs="#riga85_art2"/>
+dell’amministrazione. Questo pericolo e questo danno sono
+<lb facs="#riga86_art2"/>
+tra le cagioni più efficaci della instabilità delle istituzioni 
+<lb facs="#riga87_art2"/>
+parlamentini negli Stati dell’ <placeName>Europa</placeName> continentale, e della
+<lb facs="#riga88_art2"/>
+scarsa estimazione, ch’esse godono presso le classi, le quali  
+<lb facs="#riga89_art2"/>
+non partecipano direttamente in quella che suol dirsi vita                     
+<lb facs="#riga90_art2"/>
+politica. Ma, poiché i due fatti, dai quali coteste cagioni 
+<lb facs="#riga91_art2"/>
+sono determinate, son tali che non è possibile pensare a
+<lb facs="#riga92_art2"/>
+rimuoverli o anche ad arrestarne fa crescente prevalenza, 
+<lb facs="#riga93_art2"/>
+senza pensare in pari tempo a una mutazione radicale non
+<lb facs="#riga94_art2"/>
+solo degli ordini politici, ina della costituzione stessa della
+<lb facs="#riga95_art2"/>
+nostre società, i rimedi si dovranno cercare in ordinamenti 
+<lb facs="#riga96_art2"/>
+complementari, che valgano a impedire non il duplice svol-<lb break="no"/>
+<lb facs="#riga97_art2"/>
+gimento consentaneo, per tanti rispetti salutare e progres-<lb break="no"/>
+<lb facs="#riga98_art2"/>
+sivo, delle funzioni amministrative e delle forme parlamen-<lb break="no"/>
+<lb facs="#riga99_art2"/>
+tari, ma solamente i mali, che derivano dalla loro combi-<lb break="no"/>
+<lb facs="#riga100_art2"/>
+nazione inevitabile.
+<lb facs="#riga101_art2"/>
+I mali, cui noi accenniamo, furono risentiti o previsti               
+<lb facs="#riga102_art2"/>
+da coloro che, non molti anni fa, presero a propugnare 
+<lb facs="#riga103_art2"/>
+un sistema di rimedi, cercato nei metodi per giungere alla 
+<lb facs="#riga104_art2"/>
+rappresentanza delle minoranze, o alla rappresentanza pro-<lb break="no"/>
+<lb facs="#riga105_art2"/>
+porzionale di tutti gli elettori, nelle pubbliche assemblee.               
+<lb facs="#riga106_art2"/>
+  
+Ma, pur senza negare ogni valore di utile applicabilità                   
+<lb facs="#riga107_art2"/>
+ 
+pratica a quei concetti, è forza riconoscere che la loro ef-<lb break="no"/>
+<lb facs="#riga108_art2"/>
+ficacia è stata di gran lunga minore del rumore, che se n’è
+<lb facs="#riga109_art2"/>
+menato per qualche tempo. Nè la dimenticanza, ch’è se-<lb break="no"/>
+<lb facs="#riga110_art2"/>
+guita rapidamente, è del tutto ingiustificata. Imperocché
+
+<cb n="2"/>
+
+<lb facs="#riga111_art2"/>
+il vizio fondamentale di quelle speciose proposte era il non
+<lb facs="#riga112_art2"/>
+uscire dall’orbita del formalismo costituzionale, il reputare
+<lb facs="#riga113_art2"/>
+sufficiente ad ogni bisogno un perfezionamento meramente
+<lb facs="#riga114_art2"/>
+meccanico dei congegni esistenti, che in fondo non poteva 
+<lb facs="#riga115_art2"/>
+modificare l’indole e gli effetti della loro azione. Concessa
+<lb facs="#riga116_art2"/>
+pure come realmente conseguibile la rappresentanza pro-<lb break="no"/>
+<lb facs="#riga117_art2"/>
+porzionale degl’interessi e delle opinioni del corpo eletto-<lb break="no"/>
+<lb facs="#riga118_art2"/>
+rale, concesso che in tale ipotesi un governo qualsiasi sa-<lb break="no"/>
+<lb facs="#riga119_art2"/>
+rebbe stato possibile, questo non avrebbe potuto non es-<lb break="no"/>
+<lb facs="#riga120_art2"/>
+sere sempre governo di una maggioranza, comunque costi-<lb break="no"/>
+<lb facs="#riga121_art2"/>
+tuita nell’Assemblea. La probabilità degli abusi del governo
+<lb facs="#riga122_art2"/>
+di partito ne sarebbe stata per alcuni rispetti diminuita,
+<lb facs="#riga123_art2"/>
+per altri esacerbata. E ad ogni modo non si dee dimenti-<lb break="no"/>
+<lb facs="#riga124_art2"/>
+care che, per esteso che sia un corpo elettorale, esso non 
+<lb facs="#riga125_art2"/>
+comprenderà mai tutta la nazione ; e che la <foreign xml:lang="la" rend="italic">fictio</foreign> della rap-<lb break="no"/>
+<lb facs="#riga126_art2"/>
+presentanza politica non si può ragionevolmente estendere 
+<lb facs="#riga127_art2"/>
+fino al punto di reputare compiutamente garontiti i rap-<lb break="no"/>
+<lb facs="#riga128_art2"/>
+ 
+presentati contro le negligenze, le colpe o il malvolere dei             
+<lb facs="#riga129_art2"/>
+   
+rappresentanti.  
+<lb facs="#riga130_art2"/>
+Il vero è, che il rimedio non si trova nella fonte stessa 
+<lb facs="#riga131_art2"/>
+del male. È forza cercarlo non nelle conseguenze logiche
+<lb facs="#riga132_art2"/>
+del principio della rappresentanza politica, che finalmente 
+<lb facs="#riga133_art2"/>
+non è se non un metodo, il più adatto forse ai tempi nostri, 
+<lb facs="#riga134_art2"/>
+pel conseguimento dei fini dello Stato ; ma nelle esigenze
+<lb facs="#riga135_art2"/>
+logiche e pratiche del più alto e incontestato e immutabile 
+<lb facs="#riga136_art2"/>
+di questi fini, e della sola forma in cui è dato effettuarlo :
+<lb facs="#riga137_art2"/>
+nelle esigenze cioè della garentia del diritto in tutti gli ordini
+<lb facs="#riga138_art2"/>
+della vita sociale, e della sovranità della legge. Or non è
+<lb facs="#riga139_art2"/>
+a credere, che questo fine sia stato sempre, e sia tuttora, 
+<lb facs="#riga140_art2"/>
+compiutamente inteso. Il — <foreign xml:lang="la" rend="italic">justitia regnorum fundamentum</foreign>—
+<lb facs="#riga141_art2"/>
+venne riconosciuto ed applicato, da un tempo che si può dire
+<lb facs="#riga142_art2"/>
+immemorabile, al diritto privato. Ma nei rapporti di diritto
+<lb facs="#riga143_art2"/>
+pubblico non v’è stata, per lunghissimo tempo, altra norma
+<lb facs="#riga144_art2"/>
+regolatrice, che la volontà del principe, sia il principato
+<lb facs="#riga145_art2"/>
+di un solo, o di pochi, o di molti.
+<lb facs="#riga146_art2"/>
+Del governo libero, nel senso che la sua sostanza sia
+<lb facs="#riga147_art2"/>
+l'imperio della legge, anche in ciò che si attiene all’esercizio 
+<lb facs="#riga148_art2"/>
+dell’autorità dello Stato e delle libertà politiche dei cittadini,
+<lb facs="#riga149_art2"/>
+s’ hanno taluni principii incompiuti e malcerti negli Stati 
+<lb facs="#riga150_art2"/>
+più civili dell’antichità. Dipoi se ne perde ogni vestigio; fin
+<lb facs="#riga151_art2"/>
+che modernamente non risorge, poco men che perfetto, in
+<lb facs="#riga152_art2"/>
+un concetto, che, in parte per inconscia evoluzione storica, in
+<lb facs="#riga153_art2"/>
+parte per consapevoli tendenze razionali, s’è venuto attuando 
+<lb facs="#riga154_art2"/>
+in tempi relativamente recenti; ma si tiene, nel maggior 
+<lb facs="#riga155_art2"/>
+numero degli Stati moderni, ancora lontano da quella per-<lb break="no"/>
+<lb facs="#riga156_art2"/>
+fezione effettiva, a cui 1’avvicinarsi, nei limiti consentiti dallo 
+<lb facs="#riga157_art2"/>
+condizioni di fatto, è il più alto e più vero problema della
+<lb facs="#riga158_art2"/>
+politica. È ormai riconosciuto, ed in massima parte effettuato, 
+<lb facs="#riga159_art2"/>
+che norme certe debbano regolare quella parte del diritto
+<lb facs="#riga160_art2"/>
+pubblico, che concerne la partecipazione dei cittadini nel
+<lb facs="#riga161_art2"/>
+governo della cosa pubblica, sotto forma di legislazione. Ma 
+<lb facs="#riga162_art2"/>
+non è del pari chiaramente riconosciuto, e ancor meno sod-<lb break="no"/>
+<lb facs="#riga163_art2"/>
+   
+disfatto, il bisogno, che norme certe di legge regolino            
+<lb facs="#riga164_art2"/>
+  
+quell’altra parte del diritto pubblico, che nasce dalle fun-<lb break="no"/>
+<lb facs="#riga165_art2"/>
+zioni operose dello Stato, dall’esercizio del potere, che alle  
+<lb facs="#riga166_art2"/>
+autorità amministrative, costituite o no per via di elezione
+<lb facs="#riga167_art2"/>
+e in forma di rappresentanza, compete sopra la personalità
+<lb facs="#riga168_art2"/>
+fìsica, intellettuale o economica dei singoli cittadini e delle 
+<lb facs="#riga169_art2"/>
+libere associazioni ; nonché quell’altra parte, anch’essa gran-<lb break="no"/>
+<lb facs="#riga170_art2"/>
+dissima e progrediente col crescere e col complicarsi dell’ag-<lb break="no"/>
+<lb facs="#riga171_art2"/>
+gregato sociale, che nasce dallo scomporsi dello Stato in 
+<lb facs="#riga172_art2"/>
+parecchi e diversi ordini di associazioni forzose, delle quali 
+<lb facs="#riga173_art2"/>
+bisogna garentire una certa autonomia di vita, e regolare le
+<lb facs="#riga174_art2"/>
+ 
+relazioni interne e la subordinazione a un supremo centro    
+<lb facs="#riga175_art2"/>
+unificatore. Col solo costituire una nuova forma di princi-<lb break="no"/>
+<lb facs="#riga176_art2"/>
+pato, regolando la partecipazione dei rappresentanti il corpo
+<lb facs="#riga177_art2"/>
+elettorale nella legislazione dello Stato, non si risolve il
+
+<cb n="2" />
+
+<lb facs="#riga178_art2"/>
+problema della libertà civile e politica. Uopo è costringere
+<lb facs="#riga179_art2"/>
+il nuovo principato al rispetto di un sistema compiuto di 
+<lb facs="#riga180_art2"/>
+regole di diritto pubblico, che abbiano propri interpreti e 
+<lb facs="#riga181_art2"/>
+proprie sanzioni. Uopo è costituire quel <foreign xml:lang="la" rend="italic">forum et jus</foreign> che 
+<lb facs="#riga182_art2"/>
+<persName>Tacito</persName> lodò <persName>Tiberio</persName> non ancor tiranno di rispettare, <foreign xml:lang="la" rend="italic">si quando</foreign>
+<lb facs="#riga183_art2"/>
+<foreign xml:lang="la">
+<hi rend="italic">cum privatis disceptaret</hi>
+</foreign>. Uopo è, in altri termini, avere una
+<lb facs="#riga184_art2"/>
+legislazione sviluppata del diritto amministrativo, con un 
+<lb facs="#riga185_art2"/>
+organismo di giurisdizioni amministrative, e con sanzioni
+<lb facs="#riga186_art2"/>
+certe della responsabilità degli agenti dell’amministrazione.
+<lb facs="#riga187_art2"/>
+Non vi supplisce la vaga responsabilità politica, innanzi
+<lb facs="#riga188_art2"/>
+al <orgName>Parlamento</orgName>, dei capi supremi dell’amministrazione dello 
+<lb facs="#riga189_art2"/>
+Stato, nè tampoco la responsabilità d’imitazione, nei par-<lb break="no"/>
+<lb facs="#riga190_art2"/>
+lamentini locali, nei consigli e negli agenti eletti ad eseguire 
+<lb facs="#riga191_art2"/>
+le loro deliberazioni. Si riduce in fondo a una responsabi-<lb break="no"/>
+<lb facs="#riga192_art2"/>
+lità, non per l’esecuzione della legge, ma per l’esecuzione del 
+<lb facs="#riga193_art2"/>
+volere delle maggioranze, che ne giudicano, e lascia aperto
+<lb facs="#riga194_art2"/>
+l’adito ad arbitrii d’ogni maniera, specialmente se compiuti 
+<lb facs="#riga195_art2"/>
+nell’interesse delle maggioranze stesse. L’onnipotenza parla-<lb break="no"/>
+<lb facs="#riga196_art2"/>
+mentare, nello Stato inglese, onde se n’è derivato il concetto
+<lb facs="#riga197_art2"/>
+e la forma, è ben lontana dall’essere praticamente una verità
+<lb facs="#riga198_art2"/>
+il governo interno del paese procede secondo le leggi, non 
+<lb facs="#riga199_art2"/>
+secondo i decreti delle maggioranze partigiaue, alle quali
+<lb facs="#riga200_art2"/>
+è imposto il rispetto alle leggi fin nell’ esercizio del più
+<lb facs="#riga201_art2"/>
+antico ed effettivo dei loro diritti, nel voto del bilancio.
+<lb facs="#riga202_art2"/>
+L’ufficio di ogni <roleName>ministro</roleName> è strettamente determinato dalle
+<lb facs="#riga203_art2"/>
+leggi. Nessuna regola d’amministrazione si può mutare, se
+<lb facs="#riga204_art2"/>
+non per la via formale della legislazione, cioè con l'assenso
+<lb facs="#riga205_art2"/>
+del <roleName>Re</roleName>, e della <orgName>Camera Alta</orgName>. Il più illustre fra gli esposi-<lb break="no"/>
+<lb facs="#riga206_art2"/>
+tori del diritto pubblico inglese ha potuto affermare: — Col, 
+<lb facs="#riga207_art2"/>
+cangiamento dei ministeri non si muta, in tutta l’amministra-<lb break="no"/>
+<lb facs="#riga208_art2"/>
+zione delle province, dei circoli, dei comuni, una massima ed
+<lb facs="#riga209_art2"/>
+uno scrivano. Che sia al timone un ministro <orgName xml:lang="en">Whig</orgName> o un <orgName xml:lang="en">Tory</orgName>.
+<lb facs="#riga210_art2"/>
+<hi rend="italic">ciò non ha alcuna influenza su I' amministrazione interna del
+<lb facs="#riga211_art2"/>
+paese</hi>. » * Si può dire, anche per lontuna approssimazione, lo
+<lb facs="#riga212_art2"/>
+stesso degli Stati del Continente, nei quali non di rado una 
+<lb facs="#riga213_art2"/>
+crisi ministeriale ha nome ed effetti di rivoluzione?
+<lb facs="#riga214_art2"/>
+Il fatto è, che in questi nostri Stati il parlamentarismo
+<lb facs="#riga215_art2"/>
+s’è innestato sopra l’albero antico dell’amministrazione dei
+<lb facs="#riga216_art2"/>
+governi assoluti. Ma il bizzarro connubio non approda a bene.
+<lb facs="#riga217_art2"/>
+Gravi timori sorgono da ogni parto di un esito in pari modo
+<lb facs="#riga218_art2"/>
+funesto ; o che l’amministrazione interna debba, col pro-<lb break="no"/>
+<lb facs="#riga219_art2"/>
+gressivo esacerbarsi degli abusi esistenti, risolversi in una vi-<lb break="no"/>
+<lb facs="#riga220_art2"/>
+cenda di arbitrio e di anarchia, che sarà gravissimo ostacolo
+<lb facs="#riga221_art2"/>
+al benessere dei popoli ; o che questi, movendo da un concetto 
+<lb facs="#riga222_art2"/>
+cui non si può negare una parto di verità, cioè che il go-<lb break="no"/>
+<lb facs="#riga223_art2"/>
+verno d’un solo offra maggiori garentie di armonia col pub-<lb break="no"/>
+<lb facs="#riga224_art2"/>
+blico interesse che non il governo della maggioranza d’ un
+<lb facs="#riga225_art2"/>
+partito, o d’una classe, rinuncino violentemente al bene, ch’è
+<lb facs="#riga226_art2"/>
+tanto costato il conseguire. Di ambo i casi v’ è già qual-<lb break="no"/>
+<lb facs="#riga227_art2"/>
+che esempio; e in ambo i casi sarà spenta ogni luce di li-<lb break="no"/>
+<lb facs="#riga228_art2"/>
+bertà civile e politica. Giova solamente a rimuovere i pre-<lb break="no"/>
+<lb facs="#riga229_art2"/>
+sagi di un fosco avvenire l’osservazione, che già gli Stati
+<lb facs="#riga230_art2"/>
+più civili risentono il bisogno di una riconciliazione tra il 
+<lb facs="#riga231_art2"/>
+parlamentarismo e un’amministrazione fondata su le basi 
+<lb facs="#riga232_art2"/>
+della giustizia e della libertà; e la cercano nel solo modo
+<lb facs="#riga233_art2"/>
+in cui è possibile ottenerla : nello sviluppo progressivo del
+<lb facs="#riga234_art2"/>
+diritto pubblico interno e della sua giurisdizione. Ed è so-<lb break="no"/>
+<lb facs="#riga235_art2"/>
+pra tutto confortante per noi l’aver visto in questi giorni
+<lb facs="#riga236_art2"/>
+*<bibl>
+<persName>Rudolf ünkist </persName>,<title>Der Uechteetual und dìe Verwaltungsgerichte in
+<lb facs="#riga237_art2"/>
+Deutschland </title>.<placeName>2te Aufl. Berlin </placeName>,<date>1879</date> pag;, 62 </bibl>. In questo libro, e nelle opere
+<lb facs="#riga238_art2"/>
+maggiori elio l’hanno proceduto, il <persName>Gnoist</persName> è il più largo e autorevole pro -<lb break="no"/>
+<lb facs="#riga239_art2"/>
+pugnatore delle dottrine politiche, a cui s’ispira quest’articolo. Cfr. <foreign xml:lang="de">Due
+<lb facs="#riga240_art2"/>
+englische Verwaltungerecht mit Einschluss dee Heeres, dee Gerichte und der 
+<lb facs="#riga241_art2"/>
+Kirche</foreign>.<placeName>2te ‘ Aufl. Berlin</placeName>,<date>1867</date>. —<foreign xml:lang="de">Verwaltung, Justiz, Hechteweg, Staate
+<lb facs="#riga242_art2"/>
+verwaltung und Selbetverwaltung nach englischen und deutschen Verhält
+<lb facs="#riga243_art2"/>
+nissen</foreign>.<placeName>Berlin</placeName>,<date>1869</date>. —<foreign xml:lang="de">Selfgovernment, Communalverfassung und Ver
+<lb facs="#riga244_art2"/>
+waltungsgerichte in England </foreign>.<placeName>3te Aull. Berlin</placeName>,<date>1871</date>.
+
+<cb n="2"/>
+
+<lb facs="#riga245_art2"/>
+autorevolmente formulato il gravissimo problema innanzi 
+<lb facs="#riga246_art2"/>
+allo classi politiche o dirigenti del nostro paese. * Il quale,
+<lb facs="#riga247_art2"/>
+per speciali ragioni, oi risente forse più di qualunque altro
+<lb facs="#riga248_art2"/>
+dei grandi Stati d’<placeName>Europa</placeName>, dei mali, delle cui cagioni abbiam
+<lb facs="#riga249_art2"/>
+tentato dare un concetto generale.
+
+</ab>
+</div>
+
+<!--BIBLIOGRAFIA 1-->
+
+<div type="article" n="1" xml:lang="it">
+
+<pb n="1" facs="#bibliografia1"/>
+<cb n="1"/>
+
+<head rend="uppercase">
+<lb facs="#riga1biblio1"/>
+<persName>Crivellucci Amedeo</persName>, La controversia della lingua nel cinque-<lb break="no"/>
+<lb facs="#riga2biblio1"/>
+    cento. <placeName>Sassari</placeName>,Dessì,<date>1880</date>.
+<lb />
+</head>
+
+<ab>
+
+<lb facs="#riga3biblio1"/>
+Della lingua, per grazia di Dio o... volontà della nazione,
+<lb facs="#riga4biblio1"/>
+si è cominciato in <placeName>Italia</placeName> a disputare sin dai tempi di <persName>Dante</persName>,
+<lb facs="#riga5biblio1"/>
+e si seguita ancora, e si seguiterà, a'quel che sembra, per
+<lb facs="#riga6biblio1"/>
+un bel pezzo. Ma, oltre che per sillogismi ed aforismi, e
+<lb facs="#riga7biblio1"/>
+magari anche sofismi, trattare della controversia anche dall’a-<lb break="no"/>
+<lb facs="#riga8biblio1"/>
+spetto storico è cosa che niuno ha fatto, o fatto almeno
+<lb facs="#riga9biblio1"/>
+compiutamente: e pure forse sarebbe buon mezzo di porla
+<lb facs="#riga10biblio1"/>
+se non altro ne* suoi veri termini, e precludere per avven-<lb break="no"/>
+<lb facs="#riga11biblio1"/>
+tura la via ad altri ragionamenti più o men dotti, ma    
+<lb facs="#riga12biblio1"/>
+tutti astratti, ed ai quali già è stato risposto in passato.  
+<lb facs="#riga13biblio1"/>
+ 
+Chi si mettesse a far questa storia, farebbe dunque opera              
+<lb facs="#riga14biblio1"/>
+nuova, e anche di lettura non sgradevole, e senza dubbio
+<lb facs="#riga15biblio1"/>
+proficua. Intanto il signor <persName>Crivellucci</persName> ci dà un saggio di 
+<lb facs="#riga16biblio1"/>
+ciò che potrebbe esser un tal lavoro, restringendosi tut-<lb break="no"/>
+<lb facs="#riga17biblio1"/>
+tavia al cinquecento, che è, salvo il nostro, il secolo più
+<lb facs="#riga18biblio1"/>
+fecondo di scritti sull’ argomento della lingua. Che la me-<lb break="no"/>
+<lb facs="#riga19biblio1"/>
+nografia del <persName>Crivellucci</persName> esaurisca il soggetto non diremmo:
+<lb facs="#riga20biblio1"/>
+ma vi è, ci pare, una buona ossatura per un più ampio
+<lb facs="#riga21biblio1"/>
+lavoro da farsi, e certi giudizi e criteri direttivi ci sembrano
+<lb facs="#riga22biblio1"/>
+assai ben posti e determinati. Egli sa ben vedere come
+<lb facs="#riga23biblio1"/>
+quei controvertisti del <date>sec. XVI</date> mancassero di buon metodo,
+<lb facs="#riga24biblio1"/>
+e perciò spesso armeggiassero nel buio. Della qual menda
+<lb facs="#riga25biblio1"/>
+non vanno esenti neanche gli scrittori moderni della materia,
+<lb facs="#riga26biblio1"/>
+presso i quali troppo spesso manca il concetto di che cosa
+<lb facs="#riga27biblio1"/>
+sia una lingua, e non di rado le passioni municipali intor-<lb break="no"/>
+<lb facs="#riga28biblio1"/>
+bidano là mente. Sicché, per un certo aspetto, di poco su-<lb break="no"/>
+<lb facs="#riga29biblio1"/>
+periamo i nostri maggiori : mentre però dal <persName>Manzoni</persName> in 
+<lb facs="#riga30biblio1"/>
+poi, il problema di ciò che debba essere una lingua nazio-<lb break="no"/>
+<lb facs="#riga31biblio1"/>
+nale è stato posto con matematica precisione: e questo è 
+<lb facs="#riga32biblio1"/>
+non poco vantaggio.
+<lb facs="#riga33biblio1"/>
+Qualche altro autore del <date>sec. XVI</date> poteva, oltre i men-<lb break="no"/>
+<lb facs="#riga34biblio1"/>
+zionati da lui, citarsi dal <persName>Crivellucci</persName> per le opere e dot-<lb break="no"/>
+<lb facs="#riga35biblio1"/>
+trine: tra gli altri quell’<persName>Ascanio Persio</persName> ricordato in nota
+<lb facs="#riga36biblio1"/>
+in combutta con altri, e il cui <hi rend="italic">Discorso</hi> fu ripubblicato sul
+<lb facs="#riga37biblio1"/>
+l’edizione del <date>1592</date> dal professore <persName> Fiorentino </persName> (<placeName>Napoli</placeName>,<date>1874</date>). 
+<lb facs="#riga38biblio1"/>
+Quel <hi rend="italic">Dialogo sulla lingua</hi> accennato a pag. 45 come di 
+<lb facs="#riga39biblio1"/>
+anonimo, era bene avvertire come da taluno fu creduto
+<lb facs="#riga40biblio1"/>
+e stampato come del <persName>Machiavelli</persName>: ma il Polidori nell’edi-<lb break="no"/>
+<lb facs="#riga41biblio1"/>
+zione delle <bibl>
+<hi rend="italic">Opere minori</hi> del gran segretario (<publisher>Le Mounier</publisher>,
+<lb facs="#riga42biblio1"/>
+<date>1852</date>
+</bibl>) ha con buoni argomenti mostrato che non può
+<lb facs="#riga43biblio1"/>
+esser di lui. Alcuni piccoli errori avvertiamo qua e la. 
+<lb facs="#riga44biblio1"/>
+Il <hi rend="italic">Calmeta</hi> citato a pag. 20 non crediamo sia mai stato un
+<lb facs="#riga45biblio1"/>
+<roleName>Cardinale</roleName>, ma un povero <roleName>segretari</roleName> o <roleName>cancelliere</roleName> di qualche
+<lb facs="#riga46biblio1"/>
+corte. A pag. 27 è detto, certo per svista, <persName>Ercolano</persName> invece
+<lb facs="#riga47biblio1"/>
+di <persName>Castellano</persName>. A pag. 45 troviamo <persName>Giuseppe Giunti</persName> non mai 
+<lb facs="#riga48biblio1"/>
+esistito, invece di <persName>Filippo Giunti</persName>.
+<lb facs="#riga49biblio1"/>
+Lo scritto del <persName>Crivellucci</persName>  datato da <placeName>Pisa</placeName>
+<date>1852</date>, e ap-<lb break="no"/>
+<lb facs="#riga50biblio1"/>
+  
+pare scritto per esercizio scolastico quando egli era ivi                 
+<lb facs="#riga51biblio1"/>
+  
+allievo di Lettere: è evidente che. adesso egli lo ha ricor-<lb break="no"/>
+<lb facs="#riga52biblio1"/>
+retto ed accresciuto; e già così com’è, è qualche cosa: ma
+<lb facs="#riga53biblio1"/>
+per noi è promessa di quel maggior lavoro che l’<persName>A.</persName> dovrebbe
+<lb facs="#riga54biblio1"/>
+condurre, ampliando la parte già discorsa, e salendo e
+<lb facs="#riga55biblio1"/>
+scendendo per gli altri secoli affin di darci la compiuta storia
+<lb facs="#riga56biblio1"/>
+della singolare controversia.
+</ab>
+</div>
+
+<!--BIBLIOGRAFIA 2-->
+<div type="article" n="2" xml:lang="it">
+<pb n="2" facs="#bibliografia2"/>
+<cb n="1"/>
+<head rend="uppercase">
+
+<lb facs="#riga1biblio2"/>
+<persName>Michelangelo Schipa</persName>,<persName>Alfano I</persName>,<roleName>arcivescovo</roleName> di <placeName>Salerno</placeName>. —    
+<lb facs="#riga2biblio2"/>
+<placeName>Salerno</placeName>,Stab. tip. Nazionale,<date>1880</date>.
+<lb/>
+</head>
+
+<ab>
+<lb facs="#riga3biblio2"/>
+<persName>Alfano</persName>, nato in <placeName>Salerno</placeName> verso il <date>1015</date>, fu, per cultura e
+<lb facs="#riga4biblio2"/>
+per ingegno, tra gli uomini più notevoli del suo tempo.
+
+<cb n="2" />
+<lb facs="#riga5biblio2"/>
+Di lui ci rimangono scarse notizie, e il sig. <persName>Schipa</persName> va
+<lb facs="#riga6biblio2"/>
+lodato d’essersi messo con diligenza a coordinarle ed a
+<lb facs="#riga7biblio2"/>
+compierle. Se, dopo tanto studio, parecchi punti della bio-<lb break="no"/>
+<lb facs="#riga8biblio2"/>
+grafia di <persName>Alfano</persName> rimangono ancora avvolti nell’ombra, nes-<lb break="no"/>
+<lb facs="#riga9biblio2"/>
+suno vorrà darne colpa all’<persName>A.</persName> Egli, non potendo altro, 
+<lb facs="#riga10biblio2"/>
+si diffonde a narrare i fatti ai quali assistette e dei quali
+<lb facs="#riga11biblio2"/>
+u parte <persName>Alfano</persName>: forse tra i fatti medesimi e il carattere
+<lb facs="#riga12biblio2"/>
+e gli scritti dell’<roleName>arcivescovo</roleName> coirono relazioni intime, che
+<lb facs="#riga13biblio2"/>
+un poco pi i di riflessione avrebbe messe in rilievo; forse
+<lb facs="#riga14biblio2"/>
+parecchie cose potevano essere tralasciate ; ma se, come
+<lb facs="#riga15biblio2"/>
+pare, è il primo lavoro di critica storica che lo <persName>Schipa</persName> ab-<lb break="no"/>
+<lb facs="#riga16biblio2"/>
+bia fatto, queste mende, ammesso che sien tali, si spiegano
+<lb facs="#riga17biblio2"/>
+si scusano. Anche un certo sfoggio di erudizione, non
+<lb facs="#riga18biblio2"/>
+sempre di prima mano e non sempre necessaria, va attri-<lb break="no"/>
+<lb facs="#riga19biblio2"/>
+buito alla stessa causa.
+<lb facs="#riga20biblio2"/>
+L’<persName>A.</persName> s’occupa a lungo delle composizioni poetiche di <persName>Al-<lb break="no"/>
+<lb facs="#riga21biblio2"/>
+fano</persName> ; alcune, inedite finora, son pubblicate da lui; altre, 
+<lb facs="#riga22biblio2"/>
+già stampate scorrettamente, sono emendate su manoscritti; 
+<lb facs="#riga23biblio2"/>
+il valore storico ch’esse possono avere è indicato. Rispetto
+<lb facs="#riga24biblio2"/>
+al valore intrinseco, giudica « che lo studio degli scrittori 
+<lb facs="#riga25biblio2"/>
+latini e il tentativo d’imitarli, non mai interamente cessato,
+<lb facs="#riga26biblio2"/>
+giunse ad un grado eminente in questo scrittore. » Poiché
+<lb facs="#riga27biblio2"/>
+le premesse di tale giudizio erano già state poste in gran
+<lb facs="#riga28biblio2"/>
+parte dal <persName>Giesebrecht</persName>, al quale ricorre molto spesso lo
+<lb facs="#riga29biblio2"/>
+<persName>Schipa</persName>, sarebbe stato bene guardar l’argomento da qualche
+<lb facs="#riga30biblio2"/>
+altro punto di vista. Per esempio, si sarebbe potuto pro-<lb break="no"/>
+<lb facs="#riga31biblio2"/>
+vare, con opportuni confronti, non affermare soltanto, che
+<lb facs="#riga32biblio2"/>
+<persName>Alfano</persName> « nella conoscenza della letteratura romana e nella
+<lb facs="#riga33biblio2"/>
+bontà della forma non ebbe pari » (p.48). Anche troppo
+<lb facs="#riga34biblio2"/>
+reciso e rapido ci sembra il giudizio sui versi religiosi del-<lb break="no"/>
+<lb facs="#riga35biblio2"/>
+l’<roleName>arcivescovo</roleName> e, in generale, sulla letteratura religiosa del
+<lb facs="#riga36biblio2"/>
+medio-evo (p.23). Ad ogni modo, la monografia dello <persName>Schipa</persName>
+<lb facs="#riga37biblio2"/>
+merita l’attenzione degli studiosi della storia e della lette-<lb break="no"/>
+<lb facs="#riga38biblio2"/>
+ratura medioevale ; e ci piace sperare ch’egli continui nella
+<lb facs="#riga39biblio2"/>
+via delle ricerche diligenti e proficue.
+
+</ab>
+</div>
+
+<!--NOTIZIA 1-->
+<div type="article" n="1" xml:lang="it">
+<pb n="1" facs="#notizia1" />
+<cb n="1"/>
+<head rend="uppercase">
+<lb facs="riga1not1"/>
+Periodici Inglesi
+<lb />
+</head>
+<ab>
+<lb facs="riga2not1"/>
+<hi rend="italic">The Athenveum</hi>
+(<date>22 maggio</date>).<persName>Isacco Taylor</persName> discorre di uno specchio 
+<lb facs="riga3not1"/>
+etrusco trovato a <placeName>Cortona</placeName>, nel quale probabilmente è rappresentato l’<persName>Èr<lb break="no"/>
+<lb facs="riga4not1"/>
+cole Tirio</persName> secondo la spiegazione data dal <persName>Barone de Witte</persName> nella <foreign xml:lang="fr" rend="italic">Gasette                                         
+<lb facs="riga5not1"/>
+Archéologique</foreign>.
+<lb facs="riga6not1"/>
+—<persName>Edoardo I. L. Scott</persName> pubblica una lettera di <persName>Pietro Torregiano</persName>
+<lb facs="riga7not1"/>
+diretta al <roleName>Cardinale</roleName>
+<persName>Wolsey</persName> che diffonde molta luce sui negoziati dello
+<lb facs="riga8not1"/>
+scultore italiano coi <roleName>re</roleName> d'<placeName>Inghilterra</placeName>.
+<lb facs="riga9not1"/>
+— Accenna ad un libro di <persName>Percy Head</persName> sulla <hi rend="italic">Pittura classica ed ita-<lb break="no"/>
+<lb facs="riga10not1"/>
+liana</hi>, nel quale le diverse scuole di pittura italiana sono brevemente
+<lb facs="riga11not1"/>
+spiegate e giudicate.
+<lb facs="riga12not1"/>
+<foreign xml:lang="en" rend="italic">The Pall Mall Budget</foreign> (<date>21 maggio</date>). Ha un articolo sulle elezioni ita-<lb break="no"/>
+<lb facs="riga13not1"/>
+liane, noi quale è espressa l’opinione cho i resultati sarebbero stati più
+<lb facs="riga14not1"/>
+favorevoli per la Destra se questa non fosse tanto avversa all’abolizione
+<lb facs="riga15not1"/>
+del macinato.
+</ab>
+</div>
+
+<!--NOTIZIA 2-->
+<div type="article" n="1" xml:lang="it">
+<pb n="1" facs="#notizia2"/>
+<cb n="1"/>
+<head rend="uppercase">
+<lb facs="#riga1not2"/>
+      Periodici Francesi
+<lb />
+</head>
+
+<ab>
+<lb facs="#riga2not2"/>
+Revue d'Anthropologie(aprile). <persName>C. Issaurat</persName> fa un riassunto particola                        
+<lb facs="#riga3not2"/>
+reggiato del libro di <persName>E. Morselli</persName> sul <hi rend="italic">Suicidio</hi>, o lo giudica importante.
+<lb facs="#riga4not2"/>
+L'<hi rend="italic">Art</hi> (<date>9 maggio</date>).<persName>Enrico di Chennevieres</persName> continua a parlare della
+<lb facs="#riga5not2"/>
+vita e delle opere di <persName>Giovanni Paolo Panini</persName>.
+<lb facs="#riga6not2"/>
+—<persName>Nicola Lazzaro</persName> fa rilevare l’importanza delle antichità scoperte
+<lb facs="#riga7not2"/>
+ad <placeName>Acerra</placeName> nelle vicinanze dell’antica <placeName>Suessula</placeName>.
+
+</ab>
+</div>
+
+<!--NOTIZIA 3-->
+<div type="article" n="1" xml:lang="it">
+<pb n="1" facs="#notizia3"/>
+<cb n="1"/>
+<head rend="uppercase">
+<lb facs="#riga1not3"/>
+      Periodici Tedeschi
+<lb />
+</head>
+
+<ab>
+<lb facs="#riga2not3"/>
+Allgemeine Zeitung (<date>23 maggio</date>). Narra i principii del movimento uni-<lb break="no"/>
+<lb facs="#riga3not3"/>
+tario e parla della letteratura di quel tempo secondo l’opera del <persName>Berse-<lb break="no"/>
+<lb facs="#riga4not3"/>
+zio </persName> intitolata: <hi rend="italic">Trent'anni di vita italiana</hi>.
+<lb facs="#riga5not3"/>
+— (<date>24 maggio</date>). Il Roumont rendo conto della nuova ediziono del 
+<lb facs="#riga6not3"/>
+<persName>Vasari</persName> pubblicata dal Milanesi; ne riconosce i numerosi pregi, ma trova
+<lb facs="#riga7not3"/>
+in complesso le annotazioni insufficienti.
+<lb facs="#riga8not3"/>
+<foreign xml:lang="de" rend="italic">Beiblätter eu den Annalen der Physik und Chemie</foreign> (Fasc. di maggio). 
+<lb facs="#riga9not3"/>
+<persName>E. Wiedemann</persName> riferisce le esperienze di<persName> G. Poloni</persName> sulla capillarità del-<lb break="no"/>
+<lb facs="#riga10not3"/>
+l’acqua (<persName rend="italic">N. Cimento</persName>). Riferisce anche una relazione stabilita empirica-<lb break="no"/>
+<lb facs="#riga11not3"/>
+mente da <persName>A. Bartoli</persName> fra la coesione specifica, la densità ed il calore 
+<lb facs="#riga12not3"/>
+specifico di alcuni liquidi (<persName rend="italic">N. Cimento</persName>); accenna alla rivondicaziono di 
+<lb facs="#riga13not3"/>
+priorità fatta in proposito da <persName>C. Cantoni</persName> (<orgName>Lincei</orgName>), una senza accorgersi 
+<lb facs="#riga14not3"/>
+che fra. le relazioni additate dal <persName>Cantoni</persName> non vi è veramente quella 
+<lb facs="#riga15not3"/>
+del <persName>Bartoli</persName>.
+<lb facs="#riga16not3"/>
+—<persName>G. Wiedeman</persName>n dà un cenno dello esperienze di <persName>G. Basso</persName> sugli 
+<lb facs="#riga17not3"/>
+effetti meccanici della elettrolisi (<orgName>Acc. di Torino</orgName>).
+<lb facs="#riga18not3"/>
+—<persName>W. Feddersen</persName> ronde conto dei lavori di <persName>E. Villari</persName> intorno agli
+<lb facs="#riga19not3"/>
+effetti tecnici delle scariche, facendovi qualche osservazione critica
+<lb facs="#riga20not3"/>
+(<orgName rend="italic">Lincei</orgName> e <persName rend="italic">N. Cimento</persName>).
+
+</ab>
+
+</div>
+</div>
+</body>
+</text>
+</TEI>
